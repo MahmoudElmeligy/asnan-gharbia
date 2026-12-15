@@ -948,5 +948,1363 @@
     "address": "٦٠ شارع السودان، الدقي، الجيزة",
     "source_url": "https://aleyadadental.com/",
     "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-f5201423edc79e",
+    "kind": "dentist",
+    "name": "دكتور عابدين محمد",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "22 غبريال، دنا الجديدة وعزبة الوسطان، تانى الرمل، محافظة الإسكندرية 5448220",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/aabdyn-mohamed-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-befc26b112c811",
+    "kind": "dentist",
+    "name": "دكتور أحمد شوكت",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "59 شارع عبد السلام عارف، سان ستفانو، تانى الرمل، محافظة الإسكندرية 5451005",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/ahmed-shwkt-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-398994a1eded9e",
+    "kind": "dentist",
+    "name": "دكتور عماد فوزى",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "أحمد أبو سليمان، دنا الجديدة وعزبة الوسطان، تانى الرمل، محافظة الإسكندرية 5448144",
+    "hours": {
+      "السبت": "18:00-22:00",
+      "الأحد": "18:00-22:00",
+      "الاثنين": "18:00-22:00",
+      "الثلاثاء": "18:00-22:00",
+      "الأربعاء": "18:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/amad-fawzy-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-fbacab3decd9c7",
+    "kind": "dentist",
+    "name": "دكتور أمير بشري خليل",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "10 شارع عبد السلام عارف، فلمنج، قسم أول الرمل، محافظة الإسكندرية 5452010",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/amyr-bshry-khlyl-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-e1249aba09e778",
+    "kind": "dentist",
+    "name": "دكتور أيمن نادر",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "44 ياقوت الحموي، دنا الجديدة وعزبة الوسطان، تانى الرمل، محافظة الإسكندرية 5448551",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/ayman-nader-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-92c815d72b83ba",
+    "kind": "centre",
+    "name": "جراند إيليت كلينك",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "366 جمال عبد الناصر، سان ستفانو، قسم أول الرمل، محافظة الإسكندرية 5451112",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/grand-aylyt-aklynk-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-a9df6f629a5ac6",
+    "kind": "dentist",
+    "name": "دكتور هانى احمد",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "6XCR+6J5، دنا الجديدة وعزبة الوسطان، تانى الرمل، محافظة الإسكندرية 5448410",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/hany-ahmed-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-6335e5fe4b7409",
+    "kind": "dentist",
+    "name": "دكتور حازم مخيمر",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "10 الفتح، فلمنج، قسم أول الرمل، محافظة الإسكندرية 5450201",
+    "hours": {
+      "السبت": "10:00-19:30",
+      "الأحد": "10:00-19:00",
+      "الاثنين": "10:00-19:30",
+      "الثلاثاء": "10:00-19:30",
+      "الأربعاء": "10:00-19:30",
+      "الخميس": "15:00-20:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/hazm-mkhymr-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-92ec209f0b4c3b",
+    "kind": "dentist",
+    "name": "دكتور هشام الكرارجى",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "52 الجلاء، فيكتوريا، تانى الرمل، محافظة الإسكندرية 5447446",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/hesham-el-krargy-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-96df3eebbb1034",
+    "kind": "dentist",
+    "name": "دكتورة هدى محمد عبد القادر",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "3 مسجد السلام، دنا الجديدة وعزبة الوسطان، تانى الرمل، محافظة الإسكندرية 5448562",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/hoda-mohamed-abdelkadr-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-6fcd84ccca0bfa",
+    "kind": "dentist",
+    "name": "دكتور كريم إسماعيل خلف",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "6XM7+WVP، الاذاعة، فلمنج، قسم أول الرمل، محافظة الإسكندرية 5450204",
+    "hours": {
+      "السبت": "18:00-22:00",
+      "الأحد": "18:00-22:00",
+      "الاثنين": "18:00-22:00",
+      "الثلاثاء": "18:00-22:00",
+      "الأربعاء": "18:00-22:00",
+      "الخميس": "18:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/karim-asmaayl-khlf-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-60375120ff6696",
+    "kind": "dentist",
+    "name": "Dr. Karim Hommos",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "608 أمين يحيى، سان ستفانو، تانى الرمل، محافظة الإسكندرية 5451012",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/karim-hommos-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-5d2cadea87137e",
+    "kind": "dentist",
+    "name": "دكتور خالد سمير عباده",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "52P4+68Q، خورشيد القبلية، تانى الرمل، محافظة الإسكندرية 5442301",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/khaled-samir-abadh-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-4eccf3e1b54ff3",
+    "kind": "dentist",
+    "name": "دكتور مجدى عبد المجيد عوض الله",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "شارع عبد السلام عارف, سان ستفانو، قسم أول الرمل، محافظة الإسكندرية 5452054",
+    "hours": {
+      "السبت": "18:00-21:00",
+      "الأحد": "18:00-21:00",
+      "الاثنين": "18:00-21:00",
+      "الثلاثاء": "18:00-21:00",
+      "الأربعاء": "18:00-21:00",
+      "الخميس": "18:00-21:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/magdy-abdelmagid-awad-el-lh-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-37a1f051155f0f",
+    "kind": "dentist",
+    "name": "دكتور محمود أحمد الرويني",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "6XM6+36V، المحطة، حي، قسم أول الرمل، محافظة الإسكندرية 5450112",
+    "hours": {
+      "السبت": "16:00-22:00",
+      "الأحد": "16:00-22:00",
+      "الاثنين": "16:00-22:00",
+      "الثلاثاء": "16:00-22:00",
+      "الأربعاء": "16:00-22:00",
+      "الخميس": "16:00-22:00",
+      "الجمعة": "16:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mahmoud-ahmed-el-rwyny-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-1483ede08be63f",
+    "kind": "dentist",
+    "name": "دكتور محمد أحمد جلال",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "6XRQ+55G، عبد الفتاح, el sheshaee، تانى الرمل، محافظة الإسكندرية 21533",
+    "hours": {
+      "الاثنين": "15:00-21:00",
+      "الثلاثاء": "15:00-21:00",
+      "الأربعاء": "15:00-21:00",
+      "الخميس": "12:00-17:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mohamed-ahmed-glal-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-09c57c1e1dd7b9",
+    "kind": "dentist",
+    "name": "دكتور محمد الشيشينى",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "شارع أحمد أبو سليمان، دنا الجديدة وعزبة الوسطان، تانى الرمل، محافظة الإسكندرية 5448158",
+    "hours": {
+      "السبت": "11:00-16:00",
+      "الاثنين": "11:00-16:00",
+      "الأربعاء": "11:00-16:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mohamed-el-shyshyny-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-0441d0cec49f57",
+    "kind": "dentist",
+    "name": "دكتور محمد عزت موسى",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "30 الاذاعة، العاقصة وباكوس، قسم أول الرمل، محافظة الإسكندرية 5450204",
+    "hours": {
+      "السبت": "12:00-20:00",
+      "الأحد": "12:00-20:00",
+      "الاثنين": "12:00-20:00",
+      "الثلاثاء": "12:00-20:00",
+      "الأربعاء": "12:00-20:00",
+      "الخميس": "12:00-20:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mohamed-ezzat-mwsy-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-8fd45a1573e2e9",
+    "kind": "dentist",
+    "name": "Dr. Mohamed Mostafa El Maraghy",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "187 شارع عبد السلام عارف، سان ستفانو، تانى الرمل، محافظة الإسكندرية 5517007",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/mohamed-mostafa-el-maraghy-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-db9f2cd4ca744a",
+    "kind": "dentist",
+    "name": "دكتور محمد سعد",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "14 حسين شيرين، القصعي بحري، قسم أول الرمل، محافظة الإسكندرية 5450386",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/mohamed-saad-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-56042b4860b446",
+    "kind": "dentist",
+    "name": "Dr. Mohamed Taj",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "6XR9+JHP، مادلين ، متفرع من شارع مرتضى، قسم الرمل، الإسكندرية،،، قسم أول الرمل",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/mohamed-taj-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-22e46f7a9c2e8a",
+    "kind": "dentist",
+    "name": "Dr. Mohamed Wahba",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "6XRM+252، دنا الجديدة وعزبة الوسطان، تانى الرمل، محافظة الإسكندرية 5448611",
+    "hours": {
+      "السبت": "18:00-22:00",
+      "الأحد": "18:00-22:00",
+      "الاثنين": "18:00-22:00",
+      "الثلاثاء": "18:00-22:00",
+      "الأربعاء": "18:00-22:00",
+      "الخميس": "18:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mohamed-wahba-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-361d9c214df79e",
+    "kind": "dentist",
+    "name": "دكتور مينا ايوب",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "72 شارع مصطفى كامل برج التحرير فلمنج، قسم الرمل،، محافظة الإسكندرية",
+    "hours": {
+      "السبت": "17:00-22:00",
+      "الأحد": "17:00-22:00",
+      "الاثنين": "14:00-22:00",
+      "الثلاثاء": "20:00-22:00",
+      "الأربعاء": "14:00-22:00",
+      "الخميس": "17:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/myna-aywb-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-f6f7ff0385f4e4",
+    "kind": "dentist",
+    "name": "Dr. Salwa Al Deeb",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "6XVC+6HJ، مصطفى كامل الرفاعي، القصعي بحري، قسم أول الرمل، محافظة الإسكندرية 5450381",
+    "hours": {
+      "السبت": "12:06-18:00",
+      "الأحد": "12:06-18:00",
+      "الاثنين": "12:06-18:00",
+      "الثلاثاء": "12:06-18:00",
+      "الأربعاء": "12:06-18:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/salwa-al-deeb-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-0a214ab0f81a1d",
+    "kind": "dentist",
+    "name": "دكتور شهدي سعد الدين",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "5 ibn fernas, فلمنج، تانى الرمل، محافظة الإسكندرية 5450045",
+    "hours": {
+      "السبت": "10:00-17:00",
+      "الأحد": "10:00-17:00",
+      "الاثنين": "10:00-17:00",
+      "الثلاثاء": "10:00-17:00",
+      "الأربعاء": "10:00-17:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/shhdy-saad-eldin-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-ea83217c81dd7a",
+    "kind": "dentist",
+    "name": "دكتورة سمية فاضل",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "6X9R+CX6، حجر النواتية، تانى الرمل، محافظة الإسكندرية 5446412",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/smyh-fadl-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-fa67cb9b3275f1",
+    "kind": "centre",
+    "name": "Stardent Fleming",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "6XM6+H88، فلمنج، تانى الرمل، محافظة الإسكندرية 5450201",
+    "hours": {
+      "السبت": "10:00-22:00",
+      "الأحد": "10:00-22:00",
+      "الاثنين": "10:00-22:00",
+      "الثلاثاء": "10:00-22:00",
+      "الأربعاء": "10:00-22:00",
+      "الخميس": "10:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/stardent-fleming-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-47a05c44d09971",
+    "kind": "dentist",
+    "name": "د. وهيب موسى الدولى",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "542 طريق الحرية، جليم، تانى الرمل، محافظة الإسكندرية 5451006",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/whyb-mwsy-el-dwly-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "alex-raml-90a6971855e754",
+    "kind": "dentist",
+    "name": "دكتور يحيى علي أحمد",
+    "governorate": "الإسكندرية",
+    "area": "الرمل",
+    "address": "المفضل، فيكتوريا, شارع محمد إبن موسى، القصعي قبلي، تانى الرمل، محافظة الإسكندرية 5447412",
+    "hours": {
+      "السبت": "15:00-21:00",
+      "الأحد": "15:00-21:00",
+      "الاثنين": "15:00-21:00",
+      "الثلاثاء": "15:00-21:00",
+      "الأربعاء": "15:00-21:00",
+      "الخميس": "15:00-21:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/yehia-ali-ahmed-al-raml",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-ec6b1e387ae575",
+    "kind": "dentist",
+    "name": "دكتور احمد عادل غازي",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "29VX+QGJ، المنصورة (قسم 2)، ثان المنصورة، محافظة الدقهلية 7661601",
+    "hours": {
+      "السبت": "17:00-23:00",
+      "الأحد": "17:00-23:00",
+      "الاثنين": "17:00-23:00",
+      "الثلاثاء": "17:00-23:00",
+      "الأربعاء": "17:00-23:00",
+      "الخميس": "17:00-23:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/ahmed-adel-ghazy-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-828fd0a106401f",
+    "kind": "dentist",
+    "name": "دكتور أحمد فاروق",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "عبد السلام عارف، المنصورة (قسم 2)، المنصورة،، محافظة الدقهلية",
+    "hours": {
+      "السبت": "11:00-15:00",
+      "الأحد": "11:00-15:00",
+      "الاثنين": "11:00-15:00",
+      "الثلاثاء": "11:00-15:00",
+      "الخميس": "17:00-22:00",
+      "الجمعة": "17:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/ahmed-farwk-mansoura-2",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-1dc6bd3b2e648b",
+    "kind": "dentist",
+    "name": "دكتور أحمد حافظ",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "امام كلية الطب - أعلي بنك كريدي أجريكول, ٦٤ شارع الجمهورية، اول المنصورة، محافظة الدقهلية 35111",
+    "hours": {
+      "السبت": "15:00-22:00",
+      "الأحد": "15:00-22:00",
+      "الاثنين": "15:00-22:00",
+      "الثلاثاء": "15:00-22:00",
+      "الأربعاء": "15:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/ahmed-hafz-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-5a01a61b10fde4",
+    "kind": "dentist",
+    "name": "دكتور احمد مشالي",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "ميدان مشعل, بور سعيد، المنصورة (قسم 2)، اول المنصورة، محافظة الدقهلية 7652101",
+    "hours": {
+      "السبت": "13:00-22:00",
+      "الأحد": "13:00-22:00",
+      "الاثنين": "13:00-22:00",
+      "الثلاثاء": "13:00-22:00",
+      "الأربعاء": "13:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/ahmed-mshaly-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-cf4569712c56d4",
+    "kind": "dentist",
+    "name": "Dr. Ahmed Rabie Zanaty",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "Al Safwa Elegance Tower, Hay El Gamaa, ميت بدر خميس، اول المنصورة، محافظة الدقهلية 35511",
+    "hours": {
+      "السبت": "14:00-22:00",
+      "الأحد": "14:00-22:00",
+      "الاثنين": "14:00-22:00",
+      "الثلاثاء": "14:00-22:00",
+      "الأربعاء": "14:00-22:00",
+      "الخميس": "14:00-22:00",
+      "الجمعة": "14:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/ahmed-rabie-zanaty-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-249f9346b3520a",
+    "kind": "dentist",
+    "name": "Dr. Ahmed Shalaby",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "مع جيهان اعلا مطعم شرقي, المشاية العلوية, تقاطع, اول المنصورة، محافظة الدقهلية 7650045",
+    "hours": {
+      "السبت": "15:00-22:00",
+      "الأحد": "15:00-22:00",
+      "الاثنين": "15:00-22:00",
+      "الثلاثاء": "15:00-22:00",
+      "الأربعاء": "15:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/ahmed-shalaby-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-b4bc77e7c66087",
+    "kind": "dentist",
+    "name": "دكتور احمد سماحه",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "محمد صبري أبو علم، المنصورة (قسم 2)، المنصورة، محافظة الدقهلية 7660023",
+    "hours": {
+      "السبت": "14:00-22:00",
+      "الأحد": "14:00-22:00",
+      "الاثنين": "14:00-22:00",
+      "الثلاثاء": "14:00-22:00",
+      "الأربعاء": "14:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/ahmed-smahh-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-281ec5d156070a",
+    "kind": "dentist",
+    "name": "Dr. Ahmed Wafa",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "19 mahmoud sami Street, اول المنصورة، محافظة الدقهلية 35511",
+    "hours": {
+      "السبت": "14:00-23:00",
+      "الأحد": "14:00-23:00",
+      "الاثنين": "14:00-23:00",
+      "الثلاثاء": "14:00-23:00",
+      "الأربعاء": "14:00-23:00",
+      "الخميس": "14:00-23:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/ahmed-wafa-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-5eff8c3d9e57e0",
+    "kind": "dentist",
+    "name": "Dr. Ahmed wahdan",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "أحمد ماهر، المنصورة (قسم 2)، اول المنصورة، محافظة الدقهلية 7650301",
+    "hours": {
+      "السبت": "03:00-23:30",
+      "الأحد": "15:00-23:30",
+      "الاثنين": "15:00-23:30",
+      "الثلاثاء": "15:00-23:30",
+      "الأربعاء": "15:00-23:30"
+    },
+    "source_url": "https://dakatramisr.com/dr/ahmed-wahdan-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-cb71698bdf4563",
+    "kind": "dentist",
+    "name": "دكتور علي جمال",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "بعد صيدلية حمزة أعلى محل أمازون للأثاث, أحمد ماهر، المنصورة (قسم 2)، اول المنصورة، محافظة الدقهلية 35511",
+    "hours": {
+      "السبت": "15:00-23:00",
+      "الأحد": "15:00-23:00",
+      "الاثنين": "15:00-23:00",
+      "الثلاثاء": "15:30-23:30",
+      "الأربعاء": "15:00-23:00",
+      "الخميس": "15:00-23:00",
+      "الجمعة": "17:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/ali-gamal-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-0a1cbd684cdfcb",
+    "kind": "dentist",
+    "name": "دكتور عمرو السعيد",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "22 محمود عبد العظيم، المنصورة (قسم 2)، اول المنصورة، محافظة الدقهلية 7650171",
+    "hours": {
+      "السبت": "06:00-23:00",
+      "الأحد": "06:00-23:00",
+      "الاثنين": "06:00-23:00",
+      "الثلاثاء": "06:00-23:00",
+      "الخميس": "06:00-23:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/amr-el-said-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-801460e41b78b6",
+    "kind": "dentist",
+    "name": "دكتور عمرو سالم",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "392W+HWC الامام محمد عبده برج الامل امام قصر البارون، المنصورة (قسم 2)، المنصورة، محافظة الدقهلية",
+    "hours": {
+      "السبت": "12:00-22:00",
+      "الأحد": "12:00-22:00",
+      "الاثنين": "12:00-21:30",
+      "الثلاثاء": "12:00-22:00",
+      "الأربعاء": "12:00-22:00",
+      "الخميس": "12:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/amr-salm-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-37eebe751e2ca1",
+    "kind": "dentist",
+    "name": "دكتور عمرو شعيب",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "بجوار صيدلية العجمي، برج بدر، شارع عبد المنعم رياض، قناة السويس، ثان المنصورة، محافظة الدقهلية",
+    "hours": {
+      "السبت": "17:00-22:00",
+      "الاثنين": "17:00-22:00",
+      "الأربعاء": "17:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/amr-shayb-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-a106b249a0484c",
+    "kind": "dentist",
+    "name": "دكتور أسامة عبيدو",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "شارع النخلة، المنصورة (قسم 2)، اول المنصورة، محافظة الدقهلية 7650614",
+    "hours": {
+      "السبت": "09:00-23:00",
+      "الأحد": "09:00-23:00",
+      "الاثنين": "09:00-23:00",
+      "الثلاثاء": "09:00-23:00",
+      "الأربعاء": "09:00-23:00",
+      "الخميس": "09:00-23:00",
+      "الجمعة": "16:30-20:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/asamh-abydw-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-03496d50ced2c0",
+    "kind": "dentist",
+    "name": "دكتور اشرف ابراهيم",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "29R7+5JC، المنصورة (قسم 2)، المنصورة، محافظة الدقهلية 7650164",
+    "hours": {
+      "السبت": "04:00-10:30",
+      "الأحد": "04:00-10:30",
+      "الاثنين": "04:00-10:30",
+      "الثلاثاء": "04:00-10:30",
+      "الأربعاء": "04:00-10:30",
+      "الخميس": "04:00-09:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/ashraf-ibrahim-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-ed5b652cb91906",
+    "kind": "dentist",
+    "name": "دكتورة بشاير المنسي",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "حي الجامعة مستشفي محمود التخصصي شارع وكالة أبو رية مقابل عوض سراج, اول المنصورة، محافظة الدقهلية 35511",
+    "hours": {
+      "السبت": "16:00-22:00",
+      "الأحد": "16:00-22:00",
+      "الاثنين": "16:00-22:00",
+      "الثلاثاء": "16:00-22:00",
+      "الأربعاء": "16:00-22:00",
+      "الخميس": "16:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/bshayr-el-mnsy-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-dc2cbace58752b",
+    "kind": "dentist",
+    "name": "دكتور عصام جاب الله",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "مشعل بجانب بيت الرياضه الحديث, بور سعيد، المنصورة (قسم 2)، اول المنصورة، محافظة الدقهلية 7652101",
+    "hours": {
+      "السبت": "12:00-11:30",
+      "الأحد": "12:00-11:30",
+      "الاثنين": "12:00-11:30",
+      "الثلاثاء": "12:00-11:30",
+      "الأربعاء": "12:00-11:30",
+      "الخميس": "12:00-11:30"
+    },
+    "source_url": "https://dakatramisr.com/dr/essam-gab-el-lh-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-104234dd333af2",
+    "kind": "dentist",
+    "name": "دكتور فخر الدين حسن عبد الرحمن",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "29WJ+V4H، بور سعيد،، المنصورة (قسم 2)، ، المنصورة،، محافظة الدقهلية",
+    "hours": {
+      "السبت": "15:01-11:30",
+      "الأحد": "15:01-11:30",
+      "الاثنين": "15:01-11:30",
+      "الثلاثاء": "15:01-11:30",
+      "الأربعاء": "15:01-11:30"
+    },
+    "source_url": "https://dakatramisr.com/dr/fkhr-eldin-hassan-abdelrahman-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-5c0a497dd30179",
+    "kind": "dentist",
+    "name": "Dr. Hamdi Hosni",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "برج الصفوه اليجانس تاور, ميت بدر خميس، اول المنصورة، محافظة الدقهلية 7650020",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/hamdi-hosni-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-1532c6d8520c1d",
+    "kind": "dentist",
+    "name": "دكتور هاني شاكر",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "29R9+2R5، الجلاء، المنصورة (قسم 2)، المنصورة، محافظة الدقهلية 7650710",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/hany-shakr-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-8608642af876cf",
+    "kind": "dentist",
+    "name": "Dr. hazem sultan",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "79 قناة السويس، المنصورة (قسم 2)، المنصورة، محافظة الدقهلية 7661234",
+    "hours": {
+      "السبت": "14:00-22:00",
+      "الأحد": "14:00-22:00",
+      "الاثنين": "14:00-22:00",
+      "الثلاثاء": "14:00-22:00",
+      "الأربعاء": "14:00-22:00",
+      "الخميس": "14:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/hazem-sultan-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-cca58ec2214569",
+    "kind": "dentist",
+    "name": "دكتورة هبه حامد",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "شارع الاتوبيس الدولى بجوار مكتبة الشاذلى الجديدة, المنصورة (قسم 2)، ثان المنصورة، محافظة الدقهلية 7660215",
+    "hours": {
+      "السبت": "05:00-10:00",
+      "الاثنين": "05:00-10:00",
+      "الثلاثاء": "05:00-10:00",
+      "الأربعاء": "05:00-10:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/heba-hamd-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-1df6db5fd8ae1e",
+    "kind": "dentist",
+    "name": "دكتور حمد حسام",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "بجوار فندق مارشال المحطة، أعلى صيدلية نبيل الطرشوبي, ميدان المحطة، قسم خامس صيام، ثان المنصورة، محافظة الدقهلية 35512",
+    "hours": {
+      "السبت": "15:00-23:00",
+      "الأحد": "15:00-23:00",
+      "الاثنين": "15:00-23:00",
+      "الثلاثاء": "15:00-23:00",
+      "الأربعاء": "15:00-23:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/hmd-hsam-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-a869b7977ca639",
+    "kind": "dentist",
+    "name": "دكتور حمزه عبد الهادى",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "بجوار الرمادي للمفروشات, المنصورة - شارع إسلام المتفرع من, شارع النخلة، محافظة الدقهلية 35511",
+    "hours": {
+      "السبت": "14:00-22:00",
+      "الأحد": "14:00-22:00",
+      "الاثنين": "14:00-22:00",
+      "الثلاثاء": "14:00-22:00",
+      "الأربعاء": "14:00-22:00",
+      "الخميس": "14:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/hmzh-abdelhady-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-543b6cc88af474",
+    "kind": "dentist",
+    "name": "دكتور حسام أحمد البدوي",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "مسجد الشهداء، المنصورة، محافظة الدقهلية 35111",
+    "hours": {
+      "الأحد": "15:00-21:30",
+      "الاثنين": "15:00-21:00",
+      "الثلاثاء": "15:00-21:00",
+      "الأربعاء": "15:00-21:00",
+      "الخميس": "15:00-21:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/hsam-ahmed-el-bdwy-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-a46580070f9802",
+    "kind": "dentist",
+    "name": "دكتور ابراهيم حسن القلا",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "ميدان الهابى لاند, شارع سيدى, سعد الشربيني، المنصورة (قسم 2)، المنصورة، محافظة الدقهلية",
+    "hours": {
+      "السبت": "12:00-23:00",
+      "الأحد": "12:00-23:00",
+      "الاثنين": "12:00-23:00",
+      "الثلاثاء": "12:00-23:00",
+      "الأربعاء": "12:00-23:00",
+      "الخميس": "12:00-23:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/ibrahim-hassan-el-kla-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-21d2f63f170e0e",
+    "kind": "dentist",
+    "name": "دكتور كريم جاويش",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "شارع سكة سندوب، المنصورة (قسم 2)، المنصورة، محافظة الدقهلية 7652103",
+    "hours": {
+      "السبت": "04:00-23:00",
+      "الأحد": "16:00-23:00",
+      "الاثنين": "16:00-23:00",
+      "الثلاثاء": "04:00-23:00",
+      "الأربعاء": "04:00-23:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/karim-gawysh-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-ff8a3540eff573",
+    "kind": "dentist",
+    "name": "دكتور كيرلس شتا",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "عزبة عقل بجوار مكتب تموين، شارع ١٠، قسم، ثان المنصورة، محافظة الدقهلية 7660175",
+    "hours": {
+      "الأربعاء": "16:00-23:00",
+      "الخميس": "16:00-23:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/kyrls-shta-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-eccff11206af8c",
+    "kind": "dentist",
+    "name": "دكتور محمود عبد الجليل",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "أحمد ماهر، المنصورة (قسم 2)، المنصورة، محافظة الدقهلية 7650304",
+    "hours": {
+      "السبت": "14:00-23:00",
+      "الأحد": "14:00-23:00",
+      "الاثنين": "14:00-23:00",
+      "الثلاثاء": "14:00-23:00",
+      "الأربعاء": "14:00-23:00",
+      "الخميس": "02:00-23:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mahmoud-abdelglyl-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-ec2ef4a79a24f5",
+    "kind": "dentist",
+    "name": "دكتور محمود البغدادي",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "شارع الترعة، المنصورة (قسم 2)، اول المنصورة، محافظة الدقهلية 7650152",
+    "hours": {
+      "السبت": "14:00-23:00",
+      "الأحد": "14:00-23:00",
+      "الاثنين": "14:00-23:00",
+      "الثلاثاء": "14:00-23:00",
+      "الأربعاء": "14:00-23:00",
+      "الخميس": "14:00-23:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mahmoud-el-bghdady-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-83520c039027ad",
+    "kind": "dentist",
+    "name": "دكتور محمد عبدالوهاب السعدني",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "24 شارع قناة السويس، أعلي مطعم المحمدي الدور السادس، المنصورة (ثان)، الدقهلية 24 Kanat Al Sweis St. Above Al-Mohamady Restarunt, محافظة الدقهلية 35519",
+    "hours": {
+      "السبت": "12:00-23:00",
+      "الأحد": "12:00-23:00",
+      "الاثنين": "12:00-23:00",
+      "الثلاثاء": "12:00-23:00",
+      "الأربعاء": "12:00-23:00",
+      "الخميس": "12:00-23:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mohamed-abdelwahab-el-sadny-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-4bcdd03e946f3f",
+    "kind": "dentist",
+    "name": "دكتور محمد علي عوضين",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "مدينة الفردوس،، المنصورة، محافظة الدقهلية 7651042",
+    "hours": {
+      "السبت": "19:00-23:00",
+      "الأحد": "19:00-23:00",
+      "الاثنين": "19:00-23:00",
+      "الثلاثاء": "19:00-23:00",
+      "الأربعاء": "19:00-23:00",
+      "الخميس": "19:00-23:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mohamed-ali-awdyn-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-9d87f355408ed2",
+    "kind": "dentist",
+    "name": "دكتور محمد اسماعيل",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "قناة السويس، المنصورة (قسم 2)، ثان المنصورة، محافظة الدقهلية 35511",
+    "hours": {
+      "السبت": "13:00-23:00",
+      "الأحد": "13:00-23:00",
+      "الاثنين": "13:00-23:00",
+      "الثلاثاء": "13:00-23:00",
+      "الأربعاء": "13:00-23:00",
+      "الخميس": "13:00-23:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mohamed-asmaayl-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-84071372c6f213",
+    "kind": "dentist",
+    "name": "دكتور محمد خيري",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "29J4+PX8، ميت بدر خميس، المنصورة، محافظة الدقهلية 7650102",
+    "hours": {
+      "السبت": "15:00-22:00",
+      "الأحد": "15:00-22:00",
+      "الاثنين": "15:00-22:00",
+      "الثلاثاء": "15:00-22:00",
+      "الأربعاء": "15:00-22:00",
+      "الخميس": "15:00-22:00",
+      "الجمعة": "15:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mohamed-khyry-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-e1b5704f973977",
+    "kind": "dentist",
+    "name": "دكتور محمد رمضان",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "29P5+5M7، العراقي، المنصورة (قسم 2)، المنصورة، محافظة الدقهلية 7650132",
+    "hours": {
+      "السبت": "17:00-23:00",
+      "الأحد": "17:00-23:00",
+      "الاثنين": "17:00-23:00",
+      "الثلاثاء": "17:00-23:00",
+      "الأربعاء": "17:00-23:00",
+      "الخميس": "17:00-23:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mohamed-ramadan-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-986bbc895ea0ef",
+    "kind": "dentist",
+    "name": "دكتور محمد صلاح",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "حمزة بن عبد المطلب، المنصورة (قسم 2)، المنصورة، محافظة الدقهلية 7650121",
+    "hours": {
+      "السبت": "16:00-21:00",
+      "الأحد": "16:00-21:00",
+      "الاثنين": "16:00-21:00",
+      "الثلاثاء": "16:00-21:00",
+      "الأربعاء": "16:00-21:00",
+      "الخميس": "16:00-21:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mohamed-salah-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-761f3f012312d8",
+    "kind": "dentist",
+    "name": "دكتور محمد ثروت",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "جيهان السادات، اول المنصورة، محافظة الدقهلية 35511",
+    "hours": {
+      "السبت": "15:00-22:00",
+      "الأحد": "15:00-22:00",
+      "الاثنين": "15:00-22:00",
+      "الثلاثاء": "15:00-22:00",
+      "الأربعاء": "15:00-22:00",
+      "الخميس": "15:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mohamed-thrwt-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-a70350968bf92d",
+    "kind": "dentist",
+    "name": "دكتور مهند الشاعر",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "ڤيلا الشاعر, شارع, ميت بدر خميس، المنصورة، محافظة الدقهلية",
+    "hours": {
+      "السبت": "17:00-22:00",
+      "الأحد": "17:00-22:00",
+      "الاثنين": "17:00-22:00",
+      "الثلاثاء": "17:00-22:00",
+      "الأربعاء": "17:00-22:00",
+      "الخميس": "17:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mohanad-el-shaar-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-11c8c858c6f896",
+    "kind": "dentist",
+    "name": "دكتور مصطفى عبدالشافي",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "المنصورة ـ حي الجامعة ـ نهاية شارع عبدالله مسعود، جيهان السادات، محافظة الدقهلية",
+    "hours": {
+      "السبت": "17:00-22:00",
+      "الأحد": "16:00-22:00",
+      "الاثنين": "17:00-22:00",
+      "الثلاثاء": "17:00-22:00",
+      "الأربعاء": "17:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mostafa-abdelshafy-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-067793864414a6",
+    "kind": "dentist",
+    "name": "دكتور مصطفى حسام",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "29WJ+JGC، حارة الشريف، المنصورة (قسم 2)، المنصورة، محافظة الدقهلية 7652240",
+    "hours": {
+      "السبت": "15:00-22:00",
+      "الأحد": "15:00-22:00",
+      "الاثنين": "15:00-22:00",
+      "الثلاثاء": "15:00-22:00",
+      "الأربعاء": "15:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mostafa-hsam-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-84c416ce250d49",
+    "kind": "dentist",
+    "name": "دكتور مصطفى ناصف",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "El Qasr Tower, 90 شارع الجمهورية، المنصورة (قسم 2)، اول المنصورة، محافظة الدقهلية 35111",
+    "hours": {
+      "السبت": "12:00-22:00",
+      "الأحد": "12:00-22:00",
+      "الاثنين": "12:00-22:00",
+      "الثلاثاء": "12:00-22:00",
+      "الأربعاء": "12:00-22:00",
+      "الخميس": "12:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mostafa-nasf-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-a996069772b847",
+    "kind": "dentist",
+    "name": "دكتور مصطفي صلاح",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "بنك مصر، المنصورة (قسم 2)، ثان المنصورة، محافظة الدقهلية 7660005",
+    "hours": {
+      "السبت": "16:00-22:00",
+      "الأحد": "16:00-22:00",
+      "الاثنين": "16:00-22:00",
+      "الثلاثاء": "16:00-22:00",
+      "الأربعاء": "16:00-22:00",
+      "الخميس": "16:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mostafa-salah-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-ca8857260741f9",
+    "kind": "dentist",
+    "name": "دكتور عمر الشيخ",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "اتجاه الشيماء اعلي الشمس للتكييفات, شارع كلية الآداب، المنصورة (قسم 2)، اول المنصورة، محافظة الدقهلية 7650001",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/omar-el-shykh-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-999b4182946bf0",
+    "kind": "dentist",
+    "name": "Dr. Omar Tarek",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "شارع النخلة، المنصورة (قسم 2)، اول المنصورة، محافظة الدقهلية 7650530",
+    "hours": {
+      "السبت": "15:00-03:00",
+      "الأحد": "15:00-03:00",
+      "الاثنين": "15:00-03:00",
+      "الثلاثاء": "15:00-03:00",
+      "الأربعاء": "15:00-03:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/omar-tarek-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-2a06de323327c7",
+    "kind": "dentist",
+    "name": "Dr. Osama Askar",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "29M4+5WW Hai El Gam3a, جيهان السادات، Qism 1, المنصورة، محافظة الدقهلية 7650022",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/osama-askar-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-ea13dc62bcea45",
+    "kind": "dentist",
+    "name": "Dr. Pakinam Ahmed",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "29JF+WM8, Unnamed Road, المنصورة (قسم 2)، المنصورة، محافظة الدقهلية",
+    "hours": {
+      "الأحد": "18:00-22:00",
+      "الثلاثاء": "18:00-22:00",
+      "الخميس": "18:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/pakinam-ahmed-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-96f90c620e7706",
+    "kind": "dentist",
+    "name": "دكتور رمضان عصر",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "2CW3+77W، الدراسات، المنصورة (قسم 2)، ثان المنصورة، محافظة الدقهلية 7661536",
+    "hours": {
+      "السبت": "13:00-11:00",
+      "الأحد": "13:00-11:00",
+      "الاثنين": "13:00-11:00",
+      "الثلاثاء": "13:00-11:00",
+      "الأربعاء": "13:00-23:00",
+      "الخميس": "13:00-11:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/ramadan-asr-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-d912d67563f1a6",
+    "kind": "dentist",
+    "name": "Dr. Reem El Hadidy",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "ش المدينة المنورة, مدينة مبارك، اول المنصورة، محافظة الدقهلية 7651435",
+    "hours": {
+      "السبت": "14:00-22:00",
+      "الأحد": "14:00-22:00",
+      "الاثنين": "14:00-22:00",
+      "الثلاثاء": "14:00-22:00",
+      "الأربعاء": "14:00-22:00",
+      "الخميس": "14:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/reem-el-hadidy-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-8bbb3eff8d7e56",
+    "kind": "dentist",
+    "name": "دكتور صلاح عبد الفتاح حجازى",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "29VM+2VM، عوضين، المنصورة (قسم 2)، المنصورة، محافظة الدقهلية 7660003",
+    "hours": {
+      "السبت": "15:00-22:00",
+      "الأحد": "15:00-22:00",
+      "الاثنين": "15:00-22:00",
+      "الثلاثاء": "15:00-22:00",
+      "الأربعاء": "15:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/salah-abdelfattah-hgazy-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-cce86e22fef1e2",
+    "kind": "dentist",
+    "name": "دكتور طارق محمد زايد",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "الجلاء، برج الجلاءض، اول المنصورة، محافظة الدقهلية 7650553",
+    "hours": {
+      "السبت": "18:00-22:30",
+      "الأحد": "18:00-22:00",
+      "الاثنين": "18:00-22:00",
+      "الثلاثاء": "18:00-22:00",
+      "الأربعاء": "18:00-22:00",
+      "الخميس": "18:00-21:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/tarek-mohamed-zayd-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "dak-mansoura-ed61620250c348",
+    "kind": "dentist",
+    "name": "د. يحي سامح الزهيري",
+    "governorate": "الدقهلية",
+    "area": "المنصورة",
+    "address": "أمام خير زمان بجوار كافيه زهرة, قناة السويس، المنصورة (قسم 2)، ثان المنصورة، محافظة الدقهلية 35511",
+    "hours": {
+      "السبت": "16:00-22:00",
+      "الأحد": "16:00-22:00",
+      "الاثنين": "16:00-22:00",
+      "الثلاثاء": "16:00-22:00",
+      "الأربعاء": "16:00-22:00",
+      "الخميس": "16:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/yhy-sameh-el-zhyry-mansoura",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
   }
 ]
