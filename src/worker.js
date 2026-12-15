@@ -1,7 +1,8 @@
 import damietta from './src/damietta.json';
 import districts01 from './src/districts.json';
 import districts02 from './src/districts-02.json';
-const districts = [...districts01, ...districts02];
+import districts03 from './src/districts-03.json';
+const districts = [...districts01, ...districts02, ...districts03];
 const districtKey = r => r.governorate + '/' + r.area;
 const districtCounts = districts.reduce((m,r) => (m.set(districtKey(r),(m.get(districtKey(r)) || 0) + 1),m), new Map());
 const publishedDistricts = districts.filter(r => (districtCounts.get(districtKey(r)) || 0) >= 25);
