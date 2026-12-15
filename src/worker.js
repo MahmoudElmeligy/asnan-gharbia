@@ -1,9 +1,13 @@
+import damietta from './src/damietta.json';
 /* أسنان الغربية — دليل أطباء ومراكز الأسنان في محافظة الغربية
    Cloudflare Worker + D1. كل الصفحات بتترندر من السيرفر، والبيانات من قاعدة D1. */
 
+const DAM = 'دمياط';
+const GH = 'الغربية';
+const damCount = damietta.length;
 const SITE = {
-  name: 'أسنان الغربية',
-  tagline: 'دليل أطباء ومراكز الأسنان في محافظة الغربية',
+  name: 'أسنان مصر',
+  tagline: 'دليل أطباء ومراكز الأسنان — الغربية ودمياط',
   origin: 'https://asnan-gharbia.awel-shoghlana.workers.dev',
 };
 
@@ -95,7 +99,7 @@ function layout({ title, desc, body, active = '', noindex = false }) {
 ${noindex ? '<meta name="robots" content="noindex">' : ''}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/kufi-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/kufi-arabic-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts.css">
 <link rel="stylesheet" href="/assets/styles.css">
 <meta property="og:title" content="${esc(t)}">
@@ -108,7 +112,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : ''}
   <div class="wrap">
     <a class="brand" href="/">
       <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.5c-1.6 0-2.4.8-4 .8S5 3.7 4.2 5.3c-1 2.1.1 4.4.8 6.6.5 1.6.7 3.4 1 5.1.2 1.4.6 3 1.7 3 1 0 1.3-1.4 1.6-2.8.3-1.4.6-2.7 1.7-2.7s1.4 1.3 1.7 2.7c.3 1.4.6 2.8 1.6 2.8 1.1 0 1.5-1.6 1.7-3 .3-1.7.5-3.5 1-5.1.7-2.2 1.8-4.5.8-6.6C18.9 3.7 17.6 4.3 16 4.3s-2.4-.8-4-.8Z"/></svg></span>
-      <span>أسنان الغربية<small>دليل أطباء ومراكز الأسنان</small></span>
+      <span>${esc(SITE.name)}<small>دليل أطباء ومراكز الأسنان</small></span>
     </a>
     <nav class="nav">
       <a href="/search?kind=dentist" class="${active === 'doctors' ? 'is-active' : ''}">الأطباء</a>
@@ -124,7 +128,6 @@ ${noindex ? '<meta name="robots" content="noindex">' : ''}
       <a href="/search?kind=centre">المراكز</a>
       <a href="/search">بحث</a>
       <a href="/about">عن الدليل</a>
-      <a href="/claim">أضف عيادتك</a>
     </div>
   </div>
 </header>
@@ -134,7 +137,7 @@ ${body}
     <div class="footer-cols">
       <div>
         <h3>${esc(SITE.name)}</h3>
-        <p>دليل مستقل لأطباء ومراكز الأسنان في محافظة الغربية. البيانات مجمّعة من صفحات منشورة علنًا، وكل بيان مكتوب جنبه مصدره وتاريخ آخر تحديث. مش بننشر صور الأطباء، ومش بنحجز نيابة عن حد.</p>
+        <p>دليل مستقل لأطباء ومراكز الأسنان في الغربية ودمياط. البيانات مجمّعة من صفحات منشورة علنًا، وكل بيان مكتوب جنبه مصدره وتاريخ آخر تحديث. مش بننشر صور الأطباء، ومش بنحجز نيابة عن حد.</p>
       </div>
       <div>
         <h3>تصفح</h3>
@@ -149,8 +152,8 @@ ${body}
       </div>
     </div>
     <div class="footer-bottom">
-      <span>البيانات من مصادر عامة، ومحدَّثة في ${esc(new Date().toISOString().slice(0, 10))}.</span>
-      <span>دليل غير ربحي · الغربية، مصر</span>
+      <span>البيانات من مصادر عامة. تاريخ مراجعة المصدر موجود في كل ملف.</span>
+      <span>دليل مستقل · مصر</span>
     </div>
   </div>
 </footer>
@@ -173,7 +176,7 @@ function card(r) {
     </div>
     <div>${chips.join(' ')}</div>
     <div class="card-meta">
-      <div class="row">${IC.pin}<span>${esc(r.area || 'الغربية')}${r.address ? ' — ' + esc(r.address) : ''}</span></div>
+      <div class="row">${IC.pin}<span>${esc(r.area || '')}${r.governorate ? '، ' + esc(r.governorate) : ''}${r.address ? ' — ' + esc(r.address) : ''}</span></div>
       ${st && st.today ? `<div class="row">${IC.clock}<span>${esc(st.day)}: <span class="num">${esc(st.today.replace('-', ' — '))}</span></span></div>` : ''}
       ${phones.length ? `<div class="row">${IC.phone}<span class="num">${esc(phones[0].number)}</span></div>` : `<div class="row">${IC.phone}<span class="muted">الرقم غير منشور</span></div>`}
     </div>
@@ -195,7 +198,7 @@ function searchForm({ q = '', area = '', kind = '', areas = [] }) {
       <div class="field">
         <label for="area">المدينة أو المركز</label>
         <select class="select" id="area" name="area">
-          <option value="">كل الغربية</option>
+          <option value="">كل المدن</option>
           ${areas.map((a) => `<option value="${esc(a.area)}" ${a.area === area ? 'selected' : ''}>${esc(a.area)} (${num(a.n)})</option>`).join('')}
         </select>
       </div>
@@ -222,6 +225,7 @@ async function home(env) {
       SUM(CASE WHEN phones IS NOT NULL AND phones != '[]' THEN 1 ELSE 0 END) phones,
       SUM(CASE WHEN hours IS NOT NULL AND hours != '{}' THEN 1 ELSE 0 END) hours
     FROM records WHERE status='published'`).first()) || {};
+  const govs = [{governorate: GH, n: totals.total}, {governorate: DAM, n: damCount}];
   const featured = (await env.DB.prepare(`SELECT * FROM records WHERE status='published' AND phones IS NOT NULL AND phones != '[]'
       ORDER BY (hours IS NOT NULL AND hours != '{}') DESC, area LIMIT 6`).all()).results || [];
 
@@ -230,12 +234,12 @@ async function home(env) {
     <section class="hero">
       <div class="wrap hero-inner">
         <div>
-          <span class="eyebrow">دليل مستقل · محافظة الغربية</span>
-          <h1>أطباء أسنان الغربية،<br>بمصادر مكتوبة ورا كل اسم</h1>
+          <span class="eyebrow">دليل مستقل · الغربية ودمياط</span>
+          <h1>أطباء الأسنان،<br>بمصادر مكتوبة ورا كل اسم</h1>
           <p class="lede">ابحث بالمدينة أو بالاسم أو بالشارع، شوف العنوان والمواعيد وطريقة الوصول، واعرف من فين جات المعلومة قبل ما تتحرك من البيت.</p>
           <div class="stats">
-            <div class="stat"><b class="num">${num(totals.total)}</b><span>طبيب ومركز في الدليل</span></div>
-            <div class="stat"><b class="num">${num(areas.length)}</b><span>مدينة ومركز</span></div>
+            <div class="stat"><b class="num">${num(totals.total + damCount)}</b><span>طبيب ومركز في الدليل</span></div>
+            <div class="stat"><b class="num">${num(areas.length + new Set(damietta.map(r => r.area)).size)}</b><span>مدينة ومركز</span></div>
             <div class="stat"><b class="num">${num(totals.phones)}</b><span>رقم منشور علنًا</span></div>
           </div>
         </div>
@@ -247,7 +251,16 @@ async function home(env) {
       <div class="wrap">
         <div class="section-head">
           <div>
-            <h2 class="section-title">ابحث حسب المدينة</h2>
+            <h2 class="section-title">المحافظات</h2>
+            <p class="section-sub">تصفح الملفات المتاحة في الغربية ودمياط. الدليل لا يشمل كل الأطباء أو المراكز.</p>
+          </div>
+        </div>
+        <div class="area-grid" style="margin-bottom:34px">
+          ${govs.map((g) => `<a class="area-card" href="/search?gov=${encodeURIComponent(g.governorate)}"><b>${esc(g.governorate)}</b><span class="num">${num(g.n)}</span></a>`).join('')}
+        </div>
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">مدن الغربية</h2>
             <p class="section-sub">الغربية مش مدينة واحدة. اختار مركزك وشوف اللي فيه.</p>
           </div>
         </div>
@@ -312,11 +325,16 @@ async function home(env) {
 async function search(env, url) {
   const q = (url.searchParams.get('q') || '').trim();
   const area = (url.searchParams.get('area') || '').trim();
+  const inputGov = url.searchParams.get('gov');
+  const gov = [GH, DAM].includes(inputGov) ? inputGov : '';
   const kind = (url.searchParams.get('kind') || '').trim();
   const openOnly = url.searchParams.get('open') === '1';
   const page = Math.max(1, parseInt(url.searchParams.get('page') || '1', 10) || 1);
 
-  const areas = (await env.DB.prepare(`SELECT area, COUNT(*) n FROM records WHERE status='published' AND area IS NOT NULL GROUP BY area ORDER BY n DESC`).all()).results || [];
+  const ghAreas = (await env.DB.prepare(`SELECT area, COUNT(*) n FROM records WHERE status='published' GROUP BY area`).all()).results || [];
+  const damAreas = Object.entries(damietta.reduce((acc, r) => { acc[r.area] = (acc[r.area] || 0) + 1; return acc; }, {})).map(([area,n])=>({area,n}));
+  const govs = [{governorate:GH,n:ghAreas.reduce((acc,r)=>acc+r.n,0)},{governorate:DAM,n:damCount}];
+  const areas = (gov === DAM ? damAreas : gov === GH ? ghAreas : [...ghAreas, ...damAreas]).sort((a,b)=>b.n-a.n);
 
   const where = [`status='published'`];
   const args = [];
@@ -324,9 +342,10 @@ async function search(env, url) {
   if (area) { where.push('area = ?'); args.push(area); }
   if (q) { where.push('(name LIKE ? OR address LIKE ? OR specialty LIKE ?)'); const like = `%${q}%`; args.push(like, like, like); }
 
-  const rows = (await env.DB.prepare(`SELECT * FROM records WHERE ${where.join(' AND ')}
+  const rows = gov === DAM ? [] : (await env.DB.prepare(`SELECT * FROM records WHERE ${where.join(' AND ')}
       ORDER BY (phones IS NOT NULL AND phones != '[]') DESC, (hours IS NOT NULL AND hours != '{}') DESC, name
-      LIMIT 800`).bind(...args).all()).results || [];
+      `).bind(...args).all()).results || [];
+  if (gov !== GH) rows.push(...damietta.filter(r => (!kind || r.kind === kind) && (!area || r.area === area) && (!q || [r.name,r.address,r.specialty].some(v => v?.toLowerCase().includes(q.toLowerCase())))));
 
   let list = rows;
   if (openOnly) list = rows.filter((r) => { const s = openState(parseHours(r.hours)); return s && s.open; });
@@ -338,7 +357,7 @@ async function search(env, url) {
 
   const qs = (p) => {
     const u = new URLSearchParams();
-    if (q) u.set('q', q); if (area) u.set('area', area); if (kind) u.set('kind', kind); if (openOnly) u.set('open', '1');
+    if (q) u.set('q', q); if (gov) u.set('gov', gov); if (area) u.set('area', area); if (kind) u.set('kind', kind); if (openOnly) u.set('open', '1');
     if (p > 1) u.set('page', String(p));
     const s = u.toString();
     return '/search' + (s ? '?' + s : '');
@@ -348,54 +367,66 @@ async function search(env, url) {
   const from = Math.max(1, page - 2), to = Math.min(pages, from + 4);
   for (let p = from; p <= to; p++) pagerBtns.push(p === page ? `<span class="is-current num">${p}</span>` : `<a class="num" href="${qs(p)}">${p}</a>`);
 
-  const body = `
-  <main class="wrap">
-    <div class="list-layout">
-      <aside class="filters">
-        <h2>تصفية النتائج</h2>
+  const activeCount = (q ? 1 : 0) + (area ? 1 : 0) + (kind ? 1 : 0) + (openOnly ? 1 : 0) + (gov ? 1 : 0);
+  const filterForm = (prefix) => `
         <form method="get" action="/search">
-          <div class="field"><label for="fq">بحث</label><input class="input" id="fq" name="q" value="${esc(q)}" placeholder="اسم أو شارع"></div>
-          <div class="field"><label for="fa">المدينة</label>
-            <select class="select" id="fa" name="area"><option value="">كل الغربية</option>
-            ${areas.map((a) => `<option value="${esc(a.area)}" ${a.area === area ? 'selected' : ''}>${esc(a.area)}</option>`).join('')}</select></div>
-          <div class="field"><label for="fk">النوع</label>
-            <select class="select" id="fk" name="kind"><option value="">الكل</option>
+          <div class="field"><label for="${prefix}q">بحث</label><input class="input" id="${prefix}q" name="q" value="${esc(q)}" placeholder="اسم أو شارع"></div>
+          <div class="field"><label for="${prefix}g">المحافظة</label>
+            <select class="select" id="${prefix}g" name="gov"><option value="">كل المحافظات</option>
+            ${govs.map((g) => `<option value="${esc(g.governorate)}" ${g.governorate === gov ? 'selected' : ''}>${esc(g.governorate)} (${num(g.n)})</option>`).join('')}</select></div>
+          <div class="field"><label for="${prefix}a">المدينة</label>
+            <select class="select" id="${prefix}a" name="area"><option value="">كل المدن</option>
+            ${areas.map((a) => `<option value="${esc(a.area)}" ${a.area === area ? 'selected' : ''}>${esc(a.area)} (${num(a.n)})</option>`).join('')}</select></div>
+          <div class="field"><label for="${prefix}k">النوع</label>
+            <select class="select" id="${prefix}k" name="kind"><option value="">الكل</option>
             <option value="dentist" ${kind === 'dentist' ? 'selected' : ''}>طبيب أسنان</option>
             <option value="centre" ${kind === 'centre' ? 'selected' : ''}>مركز أو عيادة</option></select></div>
           <label class="check"><input type="checkbox" name="open" value="1" ${openOnly ? 'checked' : ''}> مفتوح دلوقتي بس</label>
           <button class="btn btn-primary" type="submit">طبّق الفلتر</button>
-        </form>
-        <p class="small muted" style="margin-top:16px">${num(rows.length)} ملف مطابق قبل فلتر المواعيد.</p>
-      </aside>
-      <section>
+        </form>`;
+
+  const body = `
+  <main class="wrap">
+    <div class="list-layout">
+      <section class="results">
+        <details class="filters-mobile">
+          <summary><span>تصفية</span>${activeCount ? `<span class="filter-count">${num(activeCount)}</span>` : ''}</summary>
+          <div class="filters-mobile-body">${filterForm('m-')}</div>
+        </details>
         <div class="results-head">
-          <h1>${esc(heading)}${area ? ' في ' + esc(area) : ''}</h1>
+          <h1>${esc(heading)}${area ? ' في ' + esc(area) : gov ? ' في ' + esc(gov) : ''}</h1>
           <span class="count">${num(total)} نتيجة</span>
         </div>
-        ${slice.length ? `<div class="card-grid" style="grid-template-columns:repeat(2,1fr)">${slice.map(card).join('')}</div>` : `<div class="empty">
+        ${slice.length ? `<div class="card-grid results-grid">${slice.map(card).join('')}</div>` : `<div class="empty">
           <h3>مفيش نتايج مطابقة للفلتر ده</h3>
           <p>أسهل خطوة: شيل فلتر واحد. أو اختار مدينة جنبك من دول، كلهم فيهم ملفات بمصادرها.</p>
           <div class="empty-actions">
-            <a class="btn btn-primary" href="/search">كل الأطباء في الغربية</a>
+            <a class="btn btn-primary" href="/search">كل النتائج</a>
             ${topAreas.map((a) => `<a class="btn btn-outline" href="/search?area=${encodeURIComponent(a.area)}">${esc(a.area)} <span class="num">(${num(a.n)})</span></a>`).join('')}
           </div>
         </div>`}
         ${pages > 1 ? `<div class="pager">${page > 1 ? `<a href="${qs(page - 1)}" aria-label="السابق">›</a>` : ''}${pagerBtns.join('')}${page < pages ? `<a href="${qs(page + 1)}" aria-label="التالي">‹</a>` : ''}</div>` : ''}
       </section>
+      <aside class="filters filters-desktop">
+        <h2>تصفية النتائج</h2>
+        ${filterForm('f-')}
+        <p class="small muted" style="margin-top:16px">${num(rows.length)} ملف مطابق قبل فلتر المواعيد.</p>
+      </aside>
     </div>
   </main>`;
-  return layout({ title: `${heading}${area ? ' في ' + area : ''}`, desc: `${heading} في محافظة الغربية${area ? ' — ' + area : ''}. ${num(total)} نتيجة بمصدر مكتوب.`, body, active: 'search' });
+  return layout({ title: `${heading}${area ? ' في ' + area : ''}`, desc: `${heading} في ${gov || "الغربية ودمياط"}${area ? ' — ' + area : ''}. ${num(total)} نتيجة بمصدر مكتوب.`, body, active: 'search' });
 }
 
 /* ---------- ملف ---------- */
 async function profile(env, slug) {
-  const r = await env.DB.prepare(`SELECT * FROM records WHERE slug = ? AND status='published'`).bind(slug).first();
+  const staticRecord = damietta.find(r => r.slug === slug);
+  const r = staticRecord || await env.DB.prepare(`SELECT * FROM records WHERE slug = ? AND status='published'`).bind(slug).first();
   if (!r) return null;
   const phones = parsePhones(r.phones);
   const hours = parseHours(r.hours);
   const st = openState(hours);
-  const related = (await env.DB.prepare(`SELECT * FROM records WHERE status='published' AND area = ? AND slug != ? ORDER BY (phones IS NOT NULL AND phones != '[]') DESC, name LIMIT 3`).bind(r.area, slug).all()).results || [];
-  const mobile = phones.find((p) => isMobile(p.number));
+  const related = staticRecord ? damietta.filter(d => d.area === r.area && d.slug !== slug).slice(0,3) : (await env.DB.prepare(`SELECT * FROM records WHERE status='published' AND area = ? AND slug != ? ORDER BY (phones IS NOT NULL AND phones != '[]') DESC, name LIMIT 3`).bind(r.area, slug).all()).results || [];
+  const mobile = phones.find((p) => p.whatsapp === true && isMobile(p.number));
 
   const hoursRows = Object.keys(hours).length
     ? `<div class="hours">${DAYS.filter((d) => hours[d]).map((d) => `<div class="${st && st.day === d ? 'today' : ''}"><span class="d">${d}</span><span class="t num">${esc(hours[d].replace('-', ' — '))}</span></div>`).join('')}</div>`
@@ -422,7 +453,7 @@ async function profile(env, slug) {
   <main class="wrap profile">
     <nav class="crumbs">
       <a href="/">الرئيسية</a> ${IC.arrow}
-      <a href="/search?area=${encodeURIComponent(r.area || '')}">${esc(r.area || 'الغربية')}</a> ${IC.arrow}
+      <a href="/search?area=${encodeURIComponent(r.area || '')}&gov=${encodeURIComponent(r.governorate || '')}">${esc(r.area || '')}${r.governorate ? '، ' + esc(r.governorate) : ''}</a> ${IC.arrow}
       <span>${esc(r.name)}</span>
     </nav>
     <div class="profile-grid">
@@ -440,7 +471,7 @@ async function profile(env, slug) {
         </div>
         <dl class="facts">
           <div class="fact"><dt>التخصص</dt><dd>${esc(r.specialty || 'طب وتجميل الأسنان')}</dd></div>
-          <div class="fact"><dt>المدينة</dt><dd>${esc(r.area || 'غير محدد')}</dd></div>
+          <div class="fact"><dt>المدينة</dt><dd>${esc(r.area || 'غير محدد')}${r.governorate ? ' — محافظة ' + esc(r.governorate) : ''}</dd></div>
           <div class="fact"><dt>العنوان</dt><dd>${r.address ? esc(r.address) : '<span class="muted">العنوان مش منشور في المصدر</span>'}</dd></div>
           <div class="fact"><dt>المواعيد</dt><dd>${hoursRows}</dd></div>
           <div class="fact"><dt>الهاتف</dt><dd>${phones.length ? phones.map((p) => `<a class="num" href="${esc(telHref(p.number))}">${esc(p.number)}</a>`).join(' · ') : '<span class="muted">غير منشور</span>'}</dd></div>
@@ -459,7 +490,7 @@ function about(env) {
   const body = `
   <main class="wrap prose">
     <h1>عن الدليل</h1>
-    <p class="lede">أسنان الغربية دليل مجاني لأطباء ومراكز الأسنان في محافظة الغربية. الهدف إن المريض يعرف الاسم والعنوان والمواعيد قبل ما يتحرك، ويعرف مصدر كل معلومة.</p>
+    <p class="lede">أسنان مصر دليل مجاني لأطباء ومراكز الأسنان في الغربية ودمياط. الهدف إن المريض يعرف الاسم والعنوان والمواعيد قبل ما يتحرك، ويعرف مصدر كل معلومة.</p>
 
     <h2>البيانات جاية منين</h2>
     <ul>
@@ -482,14 +513,14 @@ function about(env) {
     <h2>حدود الدليل</h2>
     <p>الدليل مش جهة طبية ومش بيحجز ولا بيدفع ولا بيرشّح طبيب على حساب تاني. الترتيب أبجدي، والملفات اللي فيها رقم ومواعيد بتظهر الأول لأنها الأنفع للمريض. البيانات بتتغير، فاتصل قبل ما تروح.</p>
   </main>`;
-  return layout({ title: 'عن الدليل', desc: 'مصادر بيانات دليل أسنان الغربية، وحدوده، وإزاي الطبيب يصحّح ملفه.', body, active: 'about' });
+  return layout({ title: 'عن الدليل', desc: 'مصادر بيانات دليل أسنان مصر، وحدوده، وإزاي الطبيب يصحّح ملفه.', body, active: 'about' });
 }
 
 function claimPage({ done = false, error = '', prefill = '' } = {}) {
   const body = `
   <main class="wrap prose">
     <h1>طالب بالملف</h1>
-    <p class="lede">لو انت طبيب أسنان أو صاحب مركز في الغربية، اكتب بياناتك هنا وهنراجع الطلب ونحدّث الملف. مش محتاج تسجل ولا تدفع.</p>
+    <p class="lede">لو انت طبيب أسنان أو صاحب مركز في الغربية أو دمياط، اكتب بياناتك هنا وهنراجع الطلب ونحدّث الملف. مش محتاج تسجل ولا تدفع.</p>
     ${done ? `<div class="notice notice-ok">وصلنا طلبك. هنراجعه ونحدّث الملف، ولو محتاجين حاجة هنكلمك على الرقم اللي كتبته.</div>` : ''}
     ${error ? `<div class="notice notice-err">${esc(error)}</div>` : ''}
     <form class="form-card" method="post" action="/claim">
@@ -508,7 +539,7 @@ function claimPage({ done = false, error = '', prefill = '' } = {}) {
     </form>
     <p class="small muted" style="margin-top:14px">اللي بيظهر للناس بعد المراجعة: الاسم، المدينة، العنوان، المواعيد، رقم العيادة. اللي مش بيظهر: رقم موبايلك الشخصي لو مختلف، والإيميل.</p>
   </main>`;
-  return layout({ title: 'طالب بالملف', desc: 'صحّح بيانات ملفك في دليل أسنان الغربية.', body, active: 'claim' });
+  return layout({ title: 'طالب بالملف', desc: 'صحّح بيانات ملفك في دليل أسنان مصر.', body, active: 'claim' });
 }
 
 function reportPage({ done = false, error = '', slug = '' } = {}) {
@@ -535,7 +566,7 @@ function reportPage({ done = false, error = '', slug = '' } = {}) {
       <button class="btn btn-primary" type="submit">ابعت البلاغ</button>
     </form>
   </main>`;
-  return layout({ title: 'بلّغ عن معلومة غلط', desc: 'بلاغ عن بيانات غلط في دليل أسنان الغربية.', body, noindex: true });
+  return layout({ title: 'بلّغ عن معلومة غلط', desc: 'بلاغ عن بيانات غلط في دليل أسنان مصر.', body, noindex: true });
 }
 
 /* ---------- المسارات ---------- */
@@ -583,13 +614,13 @@ export default {
       if (p === '/sitemap.xml') {
         const rows = (await env.DB.prepare(`SELECT slug FROM records WHERE status='published'`).all()).results || [];
         const urls = ['/', '/search', '/about'].map((u) => `<url><loc>${SITE.origin}${u}</loc></url>`)
-          .concat(rows.map((r) => `<url><loc>${SITE.origin}/p/${encodeURIComponent(r.slug)}</loc></url>`));
+          .concat([...rows, ...damietta].map((r) => `<url><loc>${SITE.origin}/p/${encodeURIComponent(r.slug)}</loc></url>`));
         return new Response(`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.join('')}</urlset>`, { headers: { 'content-type': 'application/xml; charset=utf-8' } });
       }
 
       if (p === '/api/stats') {
         const s = await env.DB.prepare(`SELECT COUNT(*) total, SUM(CASE WHEN phones IS NOT NULL AND phones != '[]' THEN 1 ELSE 0 END) phones FROM records WHERE status='published'`).first();
-        return new Response(JSON.stringify(s), { headers: { 'content-type': 'application/json; charset=utf-8' } });
+        return new Response(JSON.stringify({...s, total: s.total + damCount, gharbia: s.total, damietta: damCount}), { headers: { 'content-type': 'application/json; charset=utf-8' } });
       }
     } catch (e) {
       console.error('ERR', e && e.stack ? e.stack : String(e));
