@@ -1,6 +1,11 @@
 import damietta from './src/damietta.json';
-import districts from './src/districts.json';
-const staticRows = [...damietta, ...districts.map(r => ({...r, specialty: 'طب الأسنان', source_name: r.source_name || 'موقع العيادة', phones: JSON.stringify((r.numbers || []).map(number => ({number}))), hours: JSON.stringify(r.hours || {})}))];
+import districts01 from './src/districts.json';
+import districts02 from './src/districts-02.json';
+const districts = [...districts01, ...districts02];
+const districtKey = r => r.governorate + '/' + r.area;
+const districtCounts = districts.reduce((m,r) => (m.set(districtKey(r),(m.get(districtKey(r)) || 0) + 1),m), new Map());
+const publishedDistricts = districts.filter(r => (districtCounts.get(districtKey(r)) || 0) >= 25);
+const staticRows = [...damietta, ...publishedDistricts.map(r => ({...r, specialty: 'طب الأسنان', source_name: r.source_name || 'موقع العيادة', phones: JSON.stringify((r.numbers || []).map(number => ({number}))), hours: JSON.stringify(r.hours || {})}))];
 /* أسنان الغربية — دليل أطباء ومراكز الأسنان في محافظة الغربية
    Cloudflare Worker + D1. كل الصفحات بتترندر من السيرفر، والبيانات من قاعدة D1. */
 
@@ -127,7 +132,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : ''}
     </nav>
   </div>
   <nav class="gov-picker" aria-label="تصفح حسب المحافظة">
-    <div class="wrap"><span>المحافظات</span>${liveGovs.map(g=>`<a href="/search?gov=${encodeURIComponent(g)}">${esc(g)}</a>`).join('')}</div>
+    <div class="wrap">${liveGovs.length <= 6 ? `<span>المحافظات</span>${liveGovs.map(g=>`<a href="/search?gov=${encodeURIComponent(g)}">${esc(g)}</a>`).join('')}` : `<form method="get" action="/search" class="gov-form"><label for="header-gov">تصفح حسب المحافظة</label><select id="header-gov" name="gov"><option value="">كل المحافظات المتاحة</option>${liveGovs.map(g=>`<option value="${esc(g)}">${esc(g)}</option>`).join('')}</select><button type="submit">اعرض</button></form>`}</div>
   </nav>
   <div class="mobile-nav">
     <div class="wrap">
@@ -605,11 +610,12 @@ async function compare(env, url) {
   };
   const body = `<main class="wrap compare-page"><div class="compare-heading"><a href="/search">الرجوع للبحث</a><h1>مقارنة الأطباء</h1><p>شوف التخصص والعنوان ومواعيد العيادة قبل ما تختار. المواعيد المنشورة مش حجز مؤكد.</p></div>
   ${rows.length < 2 ? '<div class="empty"><p>اختار طبيبين أو ثلاثة من نتائج البحث. لو ملف اختفى، اختار طبيب تاني.</p><a class="btn btn-primary" href="/search?kind=dentist">تصفح الأطباء</a></div>' : `
+   <p class="small muted compare-scroll-tip">لو مش شايف كل الأطباء، مرّر الجدول يمين أو شمال.</p>
    <div class="compare-scroll" tabindex="0" role="region" aria-label="جدول مقارنة الأطباء. مرّر أفقيًا لو الأعمدة مش كلها ظاهرة.">
    <table class="compare-table"><caption class="sr">بيانات الأطباء المختارين</caption>
    <thead><tr><th scope="col">البيانات</th>${rows.map(r=>`<th scope="col"><a href="/p/${encodeURIComponent(r.slug)}">${esc(r.name)}</a></th>`).join('')}</tr></thead>
    <tbody>${rhtml('التخصص',r=>cellText(r.specialty))}${rhtml('المنطقة',r=>cellText([r.area,r.governorate || GH].filter(Boolean).join('، ')))}${rhtml('العنوان',r=>cellText(r.address))}${rhtml('المواعيد',hoursCell)}${rhtml('الهاتف',r=>parsePhones(r.phones).length ? 'رقم منشور' : cellText(''))}${rhtml('المصدر',r=>r.source_url ? `<a href="${esc(r.source_url)}" rel="noopener noreferrer">${esc(r.source_name || 'صفحة المصدر')}</a>` : cellText(''))}</tbody></table></div>
-   <p class="small muted compare-scroll-tip">على الموبايل: مرّر الجدول يمين أو شمال لو مش شايف كل الأطباء.</p>`}
+`}
   </main>`;
   return layout({title:'مقارنة الأطباء',body, noindex:true});
 }
