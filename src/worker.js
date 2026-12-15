@@ -561,3 +561,5 @@ export default {
 };
 
 const html = (body, status = 200) => new Response(body, { status, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=60' } });
+
+// نشر تجريبي للتحقق من ثبات البيانات: 2026-12-15T08:04:57Z

@@ -12,7 +12,7 @@ run_worker_first = true
 [[d1_databases]]
 binding = "DB"
 database_name = "asnan-gharbia-db"
-database_id = "00000000-0000-4000-8000-000000000000"
+database_id = "4114db43-6730-4aca-81cc-4295616e8493"
 migrations_dir = "migrations"
 
 [[rules]]
