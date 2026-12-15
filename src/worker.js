@@ -1,6 +1,6 @@
 import damietta from './src/damietta.json';
 import districts from './src/districts.json';
-const staticRows = [...damietta, ...districts.map(r => ({...r, specialty: 'طب الأسنان', source_name: 'موقع العيادة', phones: JSON.stringify((r.numbers || []).map(number => ({number}))), hours: JSON.stringify(r.hours || {})}))];
+const staticRows = [...damietta, ...districts.map(r => ({...r, specialty: 'طب الأسنان', source_name: r.source_name || 'موقع العيادة', phones: JSON.stringify((r.numbers || []).map(number => ({number}))), hours: JSON.stringify(r.hours || {})}))];
 /* أسنان الغربية — دليل أطباء ومراكز الأسنان في محافظة الغربية
    Cloudflare Worker + D1. كل الصفحات بتترندر من السيرفر، والبيانات من قاعدة D1. */
 
@@ -164,7 +164,9 @@ ${body}
     </div>
   </div>
 </footer>
-<script src="/assets/app.js" defer></script>
+${title === 'مقارنة الأطباء' ? '' : compareBar('fixed')}
+<div class="sr" aria-live="polite" data-compare-live></div>
+<script src="/assets/app.js?v=2" defer></script>
 </body>
 </html>`;
 }
@@ -191,6 +193,7 @@ function card(r) {
       <a class="btn btn-outline" href="/p/${encodeURIComponent(r.slug)}" style="padding:8px 14px;font-size:13.5px">الملف الكامل</a>
       ${phones.length ? `<a class="btn btn-ghost" href="${esc(telHref(phones[0].number))}" style="font-size:13.5px">اتصال</a>` : `<span class="small muted">${esc(r.source_name || '')}</span>`}
     </div>
+    ${r.kind === 'dentist' ? `<button class="btn compare-add" type="button" data-compare-slug="${esc(r.slug)}" data-compare-name="${esc(r.name)}" hidden>أضف للمقارنة</button>` : ''}
   </article>`;
 }
 
@@ -404,6 +407,7 @@ async function search(env, url) {
           <h1>${esc(heading)}${area ? ' في ' + esc(area) : gov ? ' في ' + esc(gov) : ''}</h1>
           <span class="count">${num(total)} نتيجة</span>
         </div>
+        ${kind !== 'centre' ? compareBar('inline') : ''}
         ${slice.length ? `<div class="card-grid results-grid">${slice.map(card).join('')}</div>` : `<div class="empty">
           <h3>مفيش نتايج مطابقة للفلتر ده</h3>
           <p>أسهل خطوة: شيل فلتر واحد. أو اختار مدينة جنبك من دول، كلهم فيهم ملفات بمصادرها.</p>
@@ -576,6 +580,40 @@ function reportPage({ done = false, error = '', slug = '' } = {}) {
   return layout({ title: 'بلّغ عن معلومة غلط', desc: 'بلاغ عن بيانات غلط في دليل أسنان مصر.', body, noindex: true });
 }
 
+function compareBar(mode) {
+  return `<section class="compare-bar compare-bar-${mode}" data-compare-bar="${mode}" ${mode==='fixed' ? 'hidden' : ''} aria-label="اختيارات المقارنة">
+    <div class="compare-bar-copy"><strong>قارن بين الأطباء</strong><span data-compare-count>اختار ٢ أو ٣ أطباء</span></div>
+    <div class="compare-items" data-compare-items></div><a class="btn btn-primary" href="/compare" data-compare-open hidden>شوف المقارنة</a>
+  </section>`;
+}
+
+async function compare(env, url) {
+  const slugs = [...new Set(url.searchParams.getAll('p'))].filter(x => /^[\p{L}\p{N}_-]{1,160}$/u.test(x)).slice(0,3);
+  const selected = new Map(staticRows.filter(r => slugs.includes(r.slug)).map(r => [r.slug,r]));
+  const dbSlugs = slugs.filter(x => !selected.has(x));
+  if (dbSlugs.length) {
+    const {results=[]} = await env.DB.prepare(`SELECT * FROM records WHERE status='published' AND kind='dentist' AND slug IN (${dbSlugs.map(()=>'?').join(',')})`).bind(...dbSlugs).all();
+    for (const r of results) selected.set(r.slug,r);
+  }
+  const rows = slugs.map(x=>selected.get(x)).filter(r=>r?.kind==='dentist');
+  const rhtml = (label,render) => `<tr><th scope="row">${label}</th>${rows.map(r=>`<td>${render(r)}</td>`).join('')}</tr>`;
+  const cellText = s => s ? esc(s) : '<span class="muted">غير منشور</span>';
+  const hoursCell = r => {
+    const h = parseHours(r.hours);
+    const days = DAYS.filter(d => h[d]);
+    return days.length ? `<dl class="compare-hours">${days.map(d => `<div><dt>${d}</dt><dd dir="ltr">${esc(h[d])}</dd></div>`).join('')}</dl>` : cellText('');
+  };
+  const body = `<main class="wrap compare-page"><div class="compare-heading"><a href="/search">الرجوع للبحث</a><h1>مقارنة الأطباء</h1><p>شوف التخصص والعنوان ومواعيد العيادة قبل ما تختار. المواعيد المنشورة مش حجز مؤكد.</p></div>
+  ${rows.length < 2 ? '<div class="empty"><p>اختار طبيبين أو ثلاثة من نتائج البحث. لو ملف اختفى، اختار طبيب تاني.</p><a class="btn btn-primary" href="/search?kind=dentist">تصفح الأطباء</a></div>' : `
+   <div class="compare-scroll" tabindex="0" role="region" aria-label="جدول مقارنة الأطباء. مرّر أفقيًا لو الأعمدة مش كلها ظاهرة.">
+   <table class="compare-table"><caption class="sr">بيانات الأطباء المختارين</caption>
+   <thead><tr><th scope="col">البيانات</th>${rows.map(r=>`<th scope="col"><a href="/p/${encodeURIComponent(r.slug)}">${esc(r.name)}</a></th>`).join('')}</tr></thead>
+   <tbody>${rhtml('التخصص',r=>cellText(r.specialty))}${rhtml('المنطقة',r=>cellText([r.area,r.governorate || GH].filter(Boolean).join('، ')))}${rhtml('العنوان',r=>cellText(r.address))}${rhtml('المواعيد',hoursCell)}${rhtml('الهاتف',r=>parsePhones(r.phones).length ? 'رقم منشور' : cellText(''))}${rhtml('المصدر',r=>r.source_url ? `<a href="${esc(r.source_url)}" rel="noopener noreferrer">${esc(r.source_name || 'صفحة المصدر')}</a>` : cellText(''))}</tbody></table></div>
+   <p class="small muted compare-scroll-tip">على الموبايل: مرّر الجدول يمين أو شمال لو مش شايف كل الأطباء.</p>`}
+  </main>`;
+  return layout({title:'مقارنة الأطباء',body, noindex:true});
+}
+
 /* ---------- المسارات ---------- */
 export default {
   async fetch(request, env) {
@@ -607,6 +645,7 @@ export default {
 
       if (p === '/' || p === '') return html(await home(env));
       if (p === '/search') return html(await search(env, url));
+      if (p === '/compare') return html(await compare(env, url));
       if (p === '/about') return html(about(env));
       if (p === '/claim') return html(claimPage());
       if (p === '/report') return html(reportPage({ slug: url.searchParams.get('slug') || '' }));
