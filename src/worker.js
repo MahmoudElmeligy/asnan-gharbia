@@ -1,13 +1,17 @@
 import damietta from './src/damietta.json';
+import districts from './src/districts.json';
+const staticRows = [...damietta, ...districts.map(r => ({...r, specialty: 'طب الأسنان', source_name: 'موقع العيادة', phones: JSON.stringify((r.numbers || []).map(number => ({number}))), hours: JSON.stringify(r.hours || {})}))];
 /* أسنان الغربية — دليل أطباء ومراكز الأسنان في محافظة الغربية
    Cloudflare Worker + D1. كل الصفحات بتترندر من السيرفر، والبيانات من قاعدة D1. */
 
 const DAM = 'دمياط';
 const GH = 'الغربية';
-const damCount = damietta.length;
+const staticCounts = Object.entries(staticRows.reduce((a,r)=>(a[r.governorate]=(a[r.governorate]||0)+1,a),{})).map(([governorate,n])=>({governorate,n}));
+const liveGovs = [GH, ...staticCounts.map(r=>r.governorate)];
+const coverage = liveGovs.join('، ');
 const SITE = {
   name: 'أسنان مصر',
-  tagline: 'دليل أطباء ومراكز الأسنان — الغربية ودمياط',
+  tagline: 'دليل أطباء ومراكز الأسنان في مصر',
   origin: 'https://asnan-gharbia.awel-shoghlana.workers.dev',
 };
 
@@ -67,7 +71,7 @@ const waNumber = (p) => {
   return d;
 };
 const isMobile = (p) => /^01[0125]\d{8}$/.test(String(p).replace(/\D/g, ''));
-const mapHref = (r) => r.map_url || (r.lat ? `https://www.google.com/maps/search/?api=1&query=${r.lat},${r.lon}` : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent((r.name || '') + ' ' + (r.address || '') + ' الغربية مصر')}`);
+const mapHref = (r) => r.map_url || (r.lat ? `https://www.google.com/maps/search/?api=1&query=${r.lat},${r.lon}` : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent((r.name || '') + ' ' + (r.address || '') + ' ' + (r.governorate || GH) + ' مصر')}`);
 const initials = (name) => {
   const clean = String(name || '').replace(/^(د\.|دكتور|دكتورة|مركز|عيادة|عيادات)\s*/, '').trim();
   const w = clean.split(/\s+/).filter(Boolean);
@@ -122,6 +126,9 @@ ${noindex ? '<meta name="robots" content="noindex">' : ''}
       <a href="/claim" class="nav-cta">أضف عيادتك</a>
     </nav>
   </div>
+  <nav class="gov-picker" aria-label="تصفح حسب المحافظة">
+    <div class="wrap"><span>المحافظات</span>${liveGovs.map(g=>`<a href="/search?gov=${encodeURIComponent(g)}">${esc(g)}</a>`).join('')}</div>
+  </nav>
   <div class="mobile-nav">
     <div class="wrap">
       <a href="/search?kind=dentist">الأطباء</a>
@@ -137,7 +144,7 @@ ${body}
     <div class="footer-cols">
       <div>
         <h3>${esc(SITE.name)}</h3>
-        <p>دليل مستقل لأطباء ومراكز الأسنان في الغربية ودمياط. البيانات مجمّعة من صفحات منشورة علنًا، وكل بيان مكتوب جنبه مصدره وتاريخ آخر تحديث. مش بننشر صور الأطباء، ومش بنحجز نيابة عن حد.</p>
+        <p>دليل مستقل لأطباء ومراكز الأسنان في المحافظات المتاحة. البيانات مجمّعة من صفحات منشورة علنًا، وكل بيان مكتوب جنبه مصدره وتاريخ آخر تحديث. مش بننشر صور الأطباء، ومش بنحجز نيابة عن حد.</p>
       </div>
       <div>
         <h3>تصفح</h3>
@@ -225,7 +232,7 @@ async function home(env) {
       SUM(CASE WHEN phones IS NOT NULL AND phones != '[]' THEN 1 ELSE 0 END) phones,
       SUM(CASE WHEN hours IS NOT NULL AND hours != '{}' THEN 1 ELSE 0 END) hours
     FROM records WHERE status='published'`).first()) || {};
-  const govs = [{governorate: GH, n: totals.total}, {governorate: DAM, n: damCount}];
+  const govs = [{governorate: GH, n: totals.total}, ...staticCounts];
   const featured = (await env.DB.prepare(`SELECT * FROM records WHERE status='published' AND phones IS NOT NULL AND phones != '[]'
       ORDER BY (hours IS NOT NULL AND hours != '{}') DESC, area LIMIT 6`).all()).results || [];
 
@@ -234,13 +241,13 @@ async function home(env) {
     <section class="hero">
       <div class="wrap hero-inner">
         <div>
-          <span class="eyebrow">دليل مستقل · الغربية ودمياط</span>
+          <span class="eyebrow">دليل مستقل · ${esc(coverage)}</span>
           <h1>أطباء الأسنان،<br>بمصادر مكتوبة ورا كل اسم</h1>
           <p class="lede">ابحث بالمدينة أو بالاسم أو بالشارع، شوف العنوان والمواعيد وطريقة الوصول، واعرف من فين جات المعلومة قبل ما تتحرك من البيت.</p>
           <div class="stats">
-            <div class="stat"><b class="num">${num(totals.total + damCount)}</b><span>طبيب ومركز في الدليل</span></div>
-            <div class="stat"><b class="num">${num(areas.length + new Set(damietta.map(r => r.area)).size)}</b><span>مدينة ومركز</span></div>
-            <div class="stat"><b class="num">${num(totals.phones)}</b><span>رقم منشور علنًا</span></div>
+            <div class="stat"><b class="num">${num(totals.total + staticRows.length)}</b><span>طبيب ومركز في الدليل</span></div>
+            <div class="stat"><b class="num">${num(areas.length + new Set(staticRows.map(r => r.area)).size)}</b><span>مدينة ومركز</span></div>
+            <div class="stat"><b class="num">${num(totals.phones + staticRows.filter(r=>parsePhones(r.phones).length).length)}</b><span>رقم منشور علنًا</span></div>
           </div>
         </div>
         ${searchForm({ areas })}
@@ -252,7 +259,7 @@ async function home(env) {
         <div class="section-head">
           <div>
             <h2 class="section-title">المحافظات</h2>
-            <p class="section-sub">تصفح الملفات المتاحة في الغربية ودمياط. الدليل لا يشمل كل الأطباء أو المراكز.</p>
+            <p class="section-sub">تصفح الملفات المتاحة في المحافظات المتاحة. الدليل لا يشمل كل الأطباء أو المراكز.</p>
           </div>
         </div>
         <div class="area-grid" style="margin-bottom:34px">
@@ -326,15 +333,15 @@ async function search(env, url) {
   const q = (url.searchParams.get('q') || '').trim();
   const area = (url.searchParams.get('area') || '').trim();
   const inputGov = url.searchParams.get('gov');
-  const gov = [GH, DAM].includes(inputGov) ? inputGov : '';
+  const gov = liveGovs.includes(inputGov) ? inputGov : '';
   const kind = (url.searchParams.get('kind') || '').trim();
   const openOnly = url.searchParams.get('open') === '1';
   const page = Math.max(1, parseInt(url.searchParams.get('page') || '1', 10) || 1);
 
   const ghAreas = (await env.DB.prepare(`SELECT area, COUNT(*) n FROM records WHERE status='published' GROUP BY area`).all()).results || [];
-  const damAreas = Object.entries(damietta.reduce((acc, r) => { acc[r.area] = (acc[r.area] || 0) + 1; return acc; }, {})).map(([area,n])=>({area,n}));
-  const govs = [{governorate:GH,n:ghAreas.reduce((acc,r)=>acc+r.n,0)},{governorate:DAM,n:damCount}];
-  const areas = (gov === DAM ? damAreas : gov === GH ? ghAreas : [...ghAreas, ...damAreas]).sort((a,b)=>b.n-a.n);
+  const otherAreas = Object.entries(staticRows.filter(r=>!gov || r.governorate===gov).reduce((acc, r) => { acc[r.area] = (acc[r.area] || 0) + 1; return acc; }, {})).map(([area,n])=>({area,n}));
+  const govs = [{governorate:GH,n:ghAreas.reduce((acc,r)=>acc+r.n,0)},...staticCounts];
+  const areas = (gov === GH ? ghAreas : gov ? otherAreas : [...ghAreas, ...otherAreas]).sort((a,b)=>b.n-a.n);
 
   const where = [`status='published'`];
   const args = [];
@@ -342,10 +349,10 @@ async function search(env, url) {
   if (area) { where.push('area = ?'); args.push(area); }
   if (q) { where.push('(name LIKE ? OR address LIKE ? OR specialty LIKE ?)'); const like = `%${q}%`; args.push(like, like, like); }
 
-  const rows = gov === DAM ? [] : (await env.DB.prepare(`SELECT * FROM records WHERE ${where.join(' AND ')}
+  const rows = gov && gov !== GH ? [] : (await env.DB.prepare(`SELECT * FROM records WHERE ${where.join(' AND ')}
       ORDER BY (phones IS NOT NULL AND phones != '[]') DESC, (hours IS NOT NULL AND hours != '{}') DESC, name
       `).bind(...args).all()).results || [];
-  if (gov !== GH) rows.push(...damietta.filter(r => (!kind || r.kind === kind) && (!area || r.area === area) && (!q || [r.name,r.address,r.specialty].some(v => v?.toLowerCase().includes(q.toLowerCase())))));
+  if (gov !== GH) rows.push(...staticRows.filter(r => (!gov || r.governorate===gov) && (!kind || r.kind === kind) && (!area || r.area === area) && (!q || [r.name,r.address,r.specialty].some(v => v?.toLowerCase().includes(q.toLowerCase())))));
 
   let list = rows;
   if (openOnly) list = rows.filter((r) => { const s = openState(parseHours(r.hours)); return s && s.open; });
@@ -414,18 +421,18 @@ async function search(env, url) {
       </aside>
     </div>
   </main>`;
-  return layout({ title: `${heading}${area ? ' في ' + area : ''}`, desc: `${heading} في ${gov || "الغربية ودمياط"}${area ? ' — ' + area : ''}. ${num(total)} نتيجة بمصدر مكتوب.`, body, active: 'search' });
+  return layout({ title: `${heading}${area ? ' في ' + area : ''}`, desc: `${heading} في ${gov || "المحافظات المتاحة"}${area ? ' — ' + area : ''}. ${num(total)} نتيجة بمصدر مكتوب.`, body, active: 'search' });
 }
 
 /* ---------- ملف ---------- */
 async function profile(env, slug) {
-  const staticRecord = damietta.find(r => r.slug === slug);
+  const staticRecord = staticRows.find(r => r.slug === slug);
   const r = staticRecord || await env.DB.prepare(`SELECT * FROM records WHERE slug = ? AND status='published'`).bind(slug).first();
   if (!r) return null;
   const phones = parsePhones(r.phones);
   const hours = parseHours(r.hours);
   const st = openState(hours);
-  const related = staticRecord ? damietta.filter(d => d.area === r.area && d.slug !== slug).slice(0,3) : (await env.DB.prepare(`SELECT * FROM records WHERE status='published' AND area = ? AND slug != ? ORDER BY (phones IS NOT NULL AND phones != '[]') DESC, name LIMIT 3`).bind(r.area, slug).all()).results || [];
+  const related = staticRecord ? staticRows.filter(d => d.governorate === r.governorate && d.area === r.area && d.slug !== slug).slice(0,3) : (await env.DB.prepare(`SELECT * FROM records WHERE status='published' AND area = ? AND slug != ? ORDER BY (phones IS NOT NULL AND phones != '[]') DESC, name LIMIT 3`).bind(r.area, slug).all()).results || [];
   const mobile = phones.find((p) => p.whatsapp === true && isMobile(p.number));
 
   const hoursRows = Object.keys(hours).length
@@ -490,7 +497,7 @@ function about(env) {
   const body = `
   <main class="wrap prose">
     <h1>عن الدليل</h1>
-    <p class="lede">أسنان مصر دليل مجاني لأطباء ومراكز الأسنان في الغربية ودمياط. الهدف إن المريض يعرف الاسم والعنوان والمواعيد قبل ما يتحرك، ويعرف مصدر كل معلومة.</p>
+    <p class="lede">أسنان مصر دليل مجاني لأطباء ومراكز الأسنان في المحافظات المتاحة. الهدف إن المريض يعرف الاسم والعنوان والمواعيد قبل ما يتحرك، ويعرف مصدر كل معلومة.</p>
 
     <h2>البيانات جاية منين</h2>
     <ul>
@@ -520,7 +527,7 @@ function claimPage({ done = false, error = '', prefill = '' } = {}) {
   const body = `
   <main class="wrap prose">
     <h1>طالب بالملف</h1>
-    <p class="lede">لو انت طبيب أسنان أو صاحب مركز في الغربية أو دمياط، اكتب بياناتك هنا وهنراجع الطلب ونحدّث الملف. مش محتاج تسجل ولا تدفع.</p>
+    <p class="lede">لو انت طبيب أسنان أو صاحب مركز في واحدة من المحافظات المتاحة، اكتب بياناتك هنا وهنراجع الطلب ونحدّث الملف. مش محتاج تسجل ولا تدفع.</p>
     ${done ? `<div class="notice notice-ok">وصلنا طلبك. هنراجعه ونحدّث الملف، ولو محتاجين حاجة هنكلمك على الرقم اللي كتبته.</div>` : ''}
     ${error ? `<div class="notice notice-err">${esc(error)}</div>` : ''}
     <form class="form-card" method="post" action="/claim">
@@ -614,13 +621,13 @@ export default {
       if (p === '/sitemap.xml') {
         const rows = (await env.DB.prepare(`SELECT slug FROM records WHERE status='published'`).all()).results || [];
         const urls = ['/', '/search', '/about'].map((u) => `<url><loc>${SITE.origin}${u}</loc></url>`)
-          .concat([...rows, ...damietta].map((r) => `<url><loc>${SITE.origin}/p/${encodeURIComponent(r.slug)}</loc></url>`));
+          .concat([...rows, ...staticRows].map((r) => `<url><loc>${SITE.origin}/p/${encodeURIComponent(r.slug)}</loc></url>`));
         return new Response(`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.join('')}</urlset>`, { headers: { 'content-type': 'application/xml; charset=utf-8' } });
       }
 
       if (p === '/api/stats') {
         const s = await env.DB.prepare(`SELECT COUNT(*) total, SUM(CASE WHEN phones IS NOT NULL AND phones != '[]' THEN 1 ELSE 0 END) phones FROM records WHERE status='published'`).first();
-        return new Response(JSON.stringify({...s, total: s.total + damCount, gharbia: s.total, damietta: damCount}), { headers: { 'content-type': 'application/json; charset=utf-8' } });
+        return new Response(JSON.stringify({total: s.total + staticRows.length, phones: s.phones + staticRows.filter(r=>parsePhones(r.phones).length).length, gharbia: s.total, damietta: damietta.length, governorates: {[GH]: s.total, ...Object.fromEntries(staticCounts.map(r=>[r.governorate,r.n]))}}), { headers: { 'content-type': 'application/json; charset=utf-8' } });
       }
     } catch (e) {
       console.error('ERR', e && e.stack ? e.stack : String(e));
