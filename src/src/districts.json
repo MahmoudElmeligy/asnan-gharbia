@@ -1,1 +1,952 @@
-[]
+[
+  {
+    "slug": "cai-nasr-e6b8f036cd7ae1",
+    "kind": "dentist",
+    "name": "Dr. Ahmed Ayman",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "المول الطبي رقم 3 عياده رقم 256 خلف مدرسه الرايه وبجوار اشاره الوزير وسنترال, 4, مدينة نصر، محافظة القاهرة 11765",
+    "hours": {
+      "السبت": "11:00-22:00",
+      "الأحد": "11:00-22:00",
+      "الاثنين": "11:00-22:00",
+      "الثلاثاء": "11:00-22:00",
+      "الأربعاء": "11:00-22:00",
+      "الخميس": "11:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/ahmed-ayman-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-2b5b6df8518d32",
+    "kind": "dentist",
+    "name": "Dr. AHMED HEGAZY",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "3 Abo Dawoud, Elzahri, المنطقة السادسة، مدينة نصر، محافظة القاهرة",
+    "hours": {
+      "السبت": "14:00-22:00",
+      "الأحد": "14:00-22:00",
+      "الاثنين": "14:00-22:00",
+      "الثلاثاء": "14:00-22:00",
+      "الأربعاء": "14:00-22:00",
+      "الخميس": "14:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/ahmed-hegazy-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-445f1881ae93c8",
+    "kind": "dentist",
+    "name": "دكتور أمجد حسن سليمان",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "1 مصطفى النحاس, street، مدينة نصر، محافظة القاهرة 4441525",
+    "hours": {
+      "السبت": "13:00-23:00",
+      "الأحد": "13:00-23:00",
+      "الاثنين": "13:00-23:00",
+      "الثلاثاء": "13:00-23:00",
+      "الأربعاء": "13:00-23:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/amgd-hassan-soliman-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-83f6e50a543162",
+    "kind": "centre",
+    "name": "المصري الحديث للأسنان",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "7 Mostafa El Nahaas of، عباس العقاد، مدينة نصر، محافظة القاهرة 11765",
+    "hours": {
+      "السبت": "12:00-22:00",
+      "الأحد": "12:00-22:00",
+      "الاثنين": "12:00-22:00",
+      "الثلاثاء": "12:00-22:00",
+      "الأربعاء": "12:00-22:00",
+      "الخميس": "12:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/el-msry-el-hdyth-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-6e5b95c5580e81",
+    "kind": "dentist",
+    "name": "دكتور كريم محمود",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "420 al zahraa, madient, مدينة نصر، محافظة القاهرة 4444152",
+    "hours": {
+      "الأحد": "14:00-23:30",
+      "الثلاثاء": "09:00-23:30",
+      "الخميس": "09:00-23:30"
+    },
+    "source_url": "https://dakatramisr.com/dr/karim-mahmoud-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-9247e5f8dfa234",
+    "kind": "dentist",
+    "name": "Dr. Moaz Noor cosmetic",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "75 mohamed, حسين فهمى، heikal, مدينة نصر، محافظة القاهرة 12311",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/moaz-noor-cosmetic-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-c303242db8179d",
+    "kind": "dentist",
+    "name": "Dr. Mohamed Jamil Nasr city",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "بجوار جنينة مول، 21 شارع البطراوي متفرع من شارع، عباس العقاد، مدينة نصر، محافظة القاهرة 11765",
+    "hours": {
+      "السبت": "14:00-22:00",
+      "الأحد": "14:00-22:00",
+      "الاثنين": "14:00-22:00",
+      "الثلاثاء": "14:00-22:00",
+      "الأربعاء": "14:00-22:00",
+      "الخميس": "14:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mohamed-jamil-nasr-city-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-6e432acc4d0e6f",
+    "kind": "dentist",
+    "name": "Dr. MOHAMED NASER",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "مستشفي, مدينة نصر ، ٥٦ شارع الطيران, للتأمين الصحي, حسن الإمام، الرئيسي, مدينة نصر، محافظة القاهرة 11765",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/mohamed-naser-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-f2f9af2c28d791",
+    "kind": "dentist",
+    "name": "دكتور مصطفى سعيد",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "مهدي عرفه، الحي العاشر، مدينة نصر، محافظة القاهرة 4442440",
+    "hours": {
+      "السبت": "15:00-22:00",
+      "الأحد": "15:00-22:00",
+      "الاثنين": "15:00-22:00",
+      "الثلاثاء": "15:00-22:00",
+      "الأربعاء": "15:00-22:00",
+      "الخميس": "15:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mostafa-said-el-omraniya",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-f22de4264a15e0",
+    "kind": "centre",
+    "name": "Dr. N&Z Dental Clinics",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "بجوار مدرسة الراية للغات, ٣ أبو داوود الظاهري، النادي الأهلي، مدينة نصر، محافظة القاهرة 4452103",
+    "hours": {
+      "السبت": "14:00-21:00",
+      "الأحد": "14:00-21:00",
+      "الاثنين": "14:00-21:00",
+      "الثلاثاء": "14:00-21:00",
+      "الأربعاء": "14:00-21:00",
+      "الخميس": "14:00-21:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/n-z-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-73524e7197be39",
+    "kind": "dentist",
+    "name": "Dr. Omar El Didi",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "10 عبد العزيز عيسى، العاشرة، مدينة نصر، محافظة القاهرة 11762",
+    "hours": {
+      "السبت": "12:30-20:30",
+      "الأحد": "12:30-20:30",
+      "الاثنين": "12:30-20:30",
+      "الثلاثاء": "12:30-20:30",
+      "الأربعاء": "12:30-20:30",
+      "الخميس": "12:30-20:30"
+    },
+    "source_url": "https://dakatramisr.com/dr/omar-el-didi-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-8b1f1260cbb960",
+    "kind": "dentist",
+    "name": "دكتورة رضوى عصام",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "29QF+489، شارع رقم 5 - مدينة الواحة، الحي العاشر، مدينة نصر، محافظة القاهرة 4442320",
+    "hours": {
+      "السبت": "12:00-22:00",
+      "الاثنين": "12:00-22:00",
+      "الثلاثاء": "12:00-22:00",
+      "الخميس": "12:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/rdwy-essam-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-efd060a02ac42b",
+    "kind": "dentist",
+    "name": "دكتور شريف عمر",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "31 عزت سلامة, street، مدينة نصر، محافظة القاهرة 11765",
+    "hours": {
+      "السبت": "00:00-02:00",
+      "الأحد": "17:00-02:00",
+      "الاثنين": "17:00-02:00",
+      "الثلاثاء": "17:00-02:00",
+      "الأربعاء": "17:00-02:00",
+      "الخميس": "17:00-02:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/sherif-omar-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-6e39846f09719d",
+    "kind": "dentist",
+    "name": "دكتور وائل عزالدين أحمد",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "Nagati Serag, Street, مدينة نصر، محافظة القاهرة 11759",
+    "hours": {
+      "السبت": "15:00-22:00",
+      "الأحد": "15:00-22:00",
+      "الاثنين": "15:00-22:00",
+      "الثلاثاء": "15:00-22:00",
+      "الأربعاء": "15:00-22:00",
+      "الخميس": "19:00-22:00",
+      "الجمعة": "10:30-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/wael-azaldyn-ahmed-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-a1d5a78e3cd567",
+    "kind": "dentist",
+    "name": "دكتور احمد حسنين",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "Ahmed el zomor El sawaf, مهدي عرفه، مدينة نصر، محافظة القاهرة",
+    "hours": {
+      "السبت": "14:00-23:30",
+      "الأحد": "14:00-23:30",
+      "الاثنين": "16:00-22:30",
+      "الثلاثاء": "16:00-22:30",
+      "الأربعاء": "14:00-22:30",
+      "الخميس": "16:00-23:30",
+      "الجمعة": "16:00-20:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/ahmed-hsnyn-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-09d34ecb09160b",
+    "kind": "dentist",
+    "name": "دكتور امجد مجدي احمد",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "حي الواحة - مدينة نصر - بلوك ٦ - عمارة ٥أ, مدينة نصر، محافظة القاهرة",
+    "hours": {
+      "السبت": "14:00-22:00",
+      "الأحد": "14:00-22:00",
+      "الاثنين": "14:00-22:00",
+      "الثلاثاء": "14:00-22:00",
+      "الأربعاء": "14:00-22:00",
+      "الخميس": "14:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/amgd-magdy-ahmed-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-a0c8af7fb5b484",
+    "kind": "dentist",
+    "name": "دكتورة إسراء السعيد",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "28 ذاكر حسين، الحي السابع، مدينة نصر، محافظة القاهرة 4441401",
+    "hours": {
+      "السبت": "11:00-23:00",
+      "الأحد": "11:00-23:00",
+      "الاثنين": "11:00-23:00",
+      "الثلاثاء": "11:00-23:00",
+      "الأربعاء": "11:00-23:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/asra-el-said-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-883829cbdd03f2",
+    "kind": "dentist",
+    "name": "Dr. Ayman El Ghamrawy",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "Infront Of Sarag mall gate 3، فيلا، 32 Ateya El Sawalhy Street، مدينة نصر، محافظة القاهرة 11271",
+    "hours": {
+      "السبت": "12:00-22:00",
+      "الأحد": "12:00-22:00",
+      "الاثنين": "12:00-22:00",
+      "الثلاثاء": "12:00-21:30",
+      "الأربعاء": "12:00-21:30",
+      "الخميس": "12:00-21:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/ayman-el-ghamrawy-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-d40d9d5fc8e1da",
+    "kind": "dentist",
+    "name": "دكتورة بيسان عيد حنيف",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "61 مصطفى النحاس، المنطقة السادسة، مدينة نصر، محافظة القاهرة 4441564",
+    "hours": {
+      "السبت": "11:00-19:00",
+      "الأحد": "11:00-19:00",
+      "الاثنين": "11:00-19:00",
+      "الثلاثاء": "11:00-19:00",
+      "الأربعاء": "11:00-19:00",
+      "الخميس": "11:00-19:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/bysan-ayd-hnyf-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-cd601a182fd13a",
+    "kind": "dentist",
+    "name": "Dr. Hazem Elalaf",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "1192 Masaken El Dobat, Zahraa, مدينة نصر، محافظة القاهرة 4444140",
+    "hours": {
+      "السبت": "17:00-23:00",
+      "الاثنين": "17:00-23:00",
+      "الثلاثاء": "17:00-23:00",
+      "الأربعاء": "17:00-23:00",
+      "الخميس": "17:00-23:00",
+      "الجمعة": "17:00-23:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/hazem-elalaf-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-416d7e2c892496",
+    "kind": "dentist",
+    "name": "دكتور إبراهيم حسان",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "3955+J6F، المنطقة السادسة، مدينة نصر، محافظة القاهرة 4452004",
+    "hours": {
+      "السبت": "10:00-22:00",
+      "الأحد": "10:00-22:00",
+      "الاثنين": "10:00-22:00",
+      "الثلاثاء": "10:00-22:00",
+      "الأربعاء": "10:00-22:00",
+      "الخميس": "10:00-22:00",
+      "الجمعة": "10:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/ibrahim-hsan-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-18aa151c727279",
+    "kind": "dentist",
+    "name": "Dr. Mohamed Elsuofy",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "38 عزت سلامة، المنطقة السادسة، مدينة نصر، محافظة القاهرة 4450301",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/mohamed-elsuofy-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-d61e98e3f010b8",
+    "kind": "dentist",
+    "name": "دكتورة مريم البسيوني",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "بجوار مدرسة الراية, عيادة رقم ٥١٥ ميديكال سنتر ٣, أبو داوود الظاهري، مدينة نصر، محافظة القاهرة 11765",
+    "hours": {
+      "السبت": "10:00-22:00",
+      "الأحد": "10:00-22:00",
+      "الاثنين": "10:00-22:00",
+      "الثلاثاء": "10:00-22:00",
+      "الأربعاء": "10:00-22:00",
+      "الخميس": "10:00-22:00",
+      "الجمعة": "10:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mrym-el-bsywny-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-0fab4077221e90",
+    "kind": "dentist",
+    "name": "دكتور نادر عمر",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "عمارة الفا, 2 أحمد الزمر، الحي العاشر، مدينة نصر، محافظة القاهرة 11311",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/nader-omar-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-6fc969c6f1ea48",
+    "kind": "dentist",
+    "name": "Dr. Sara Mohamed",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "42 الدكتور إبراهيم ناجي، التاسعة، مدينة نصر، محافظة القاهرة 4442610",
+    "hours": {
+      "السبت": "14:00-22:00",
+      "الأحد": "14:00-22:00",
+      "الاثنين": "14:00-22:00",
+      "الثلاثاء": "14:00-22:00",
+      "الأربعاء": "14:00-22:00",
+      "الخميس": "14:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/sara-mohamed-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-6a7fbc9e9b6bf2",
+    "kind": "dentist",
+    "name": "Dr. Shady Elkelany Prime",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "١٥ بلوك ٣٥، عبد العزيز عيسى، المنطقة الثامنة، مدينة نصر، محافظة القاهرة",
+    "hours": {
+      "السبت": "17:00-22:00",
+      "الأحد": "17:00-22:00",
+      "الاثنين": "17:00-22:00",
+      "الثلاثاء": "17:00-22:00",
+      "الأربعاء": "17:00-22:00",
+      "الخميس": "17:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/shady-elkelany-prime-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "cai-nasr-3cf1326cf99f88",
+    "kind": "dentist",
+    "name": "دكتور وليد القاضي",
+    "governorate": "القاهرة",
+    "area": "مدينة نصر",
+    "address": "4 محمود عمار، الجولف، مدينة نصر، محافظة القاهرة 4451421",
+    "hours": {
+      "السبت": "13:00-22:00",
+      "الأحد": "13:00-22:00",
+      "الاثنين": "13:00-22:00",
+      "الثلاثاء": "13:00-22:00",
+      "الأربعاء": "13:00-22:00",
+      "الخميس": "13:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/walid-el-kady-nasr-city",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-57bc7f8e5cf3c8",
+    "kind": "dentist",
+    "name": "دكتور عبد الحميد عيسي",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "القاهرة الكبرى, 37 شارع وزارة الزراعة، الدقي أ، الدقى، الجيزة،, 37 أحمد عبد المنعم، الدقي أ، قسم الدقي، محافظة الجيزة 3753103",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/abdelhamid-aysy-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-a7c1d2ac5130eb",
+    "kind": "dentist",
+    "name": "دكتورة إبتسام النمر",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "16 Mohi Al Din Abou Al Ezz, الدقي، قسم الدقي، محافظة الجيزة 3751035",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/abtsam-el-nmr-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-40b7a39903916f",
+    "kind": "dentist",
+    "name": "Dr. Ahmed Ezz",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "132 شارع النيل، الدقي، قسم الدقي، محافظة الجيزة 12611",
+    "hours": {
+      "السبت": "10:00-23:00",
+      "الأحد": "10:00-23:00",
+      "الاثنين": "10:00-23:00",
+      "الثلاثاء": "10:00-23:00",
+      "الأربعاء": "10:00-23:00",
+      "الخميس": "10:00-23:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/ahmed-ezz-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-a57daea3847592",
+    "kind": "dentist",
+    "name": "دكتور علي حافظ",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "62 D الدكتور ميشيل باخوم، الدقي، قسم الدقي، محافظة الجيزة 3751102",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/ali-hafz-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-00b8800194c9b1",
+    "kind": "dentist",
+    "name": "Dr. Andrew Wagdy Dokki",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "Michael, الدكتور مبشيل باخوم، الدقي، قسم الدقي، محافظة الجيزة 3751204",
+    "hours": {
+      "السبت": "13:00-22:00",
+      "الأحد": "13:00-22:00",
+      "الاثنين": "13:00-22:00",
+      "الثلاثاء": "13:00-22:00",
+      "الأربعاء": "13:00-22:00",
+      "الخميس": "13:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/andrew-wagdy-dokki-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-f389800acdd145",
+    "kind": "dentist",
+    "name": "دكتور إسماعيل مصطفى",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "قسم الدقى، شارع الموسىقار علي إسماعيل، الدقي أ، قسم الدقي، محافظة الجيزة 3750330",
+    "hours": {
+      "السبت": "14:00-20:00",
+      "الأحد": "14:00-20:00",
+      "الاثنين": "14:00-20:00",
+      "الثلاثاء": "14:00-20:00",
+      "الأربعاء": "14:00-20:00",
+      "الخميس": "14:00-20:00",
+      "الجمعة": "14:00-20:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/asmaayl-mostafa-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-1a627595304cfa",
+    "kind": "dentist",
+    "name": "Dr. Emad Saber",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "26P3+F5H، الدقي، قسم الدقي، محافظة الجيزة 3750164",
+    "hours": {
+      "السبت": "09:00-22:00",
+      "الأحد": "09:00-22:00",
+      "الاثنين": "09:00-22:00",
+      "الثلاثاء": "09:00-22:00",
+      "الأربعاء": "09:00-22:00",
+      "الخميس": "09:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/emad-saber-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-9ad49b9e41d4df",
+    "kind": "dentist",
+    "name": "دكتورة هبة حمزة",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "25VX+MV8، الدقي، قسم الدقي، محافظة الجيزة 3751064",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/heba-hmzh-al-zawya-al-hamra",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-4b52728d4a1800",
+    "kind": "dentist",
+    "name": "دكتور هشام فاروق",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "19 الدقي، الدقي أ، قسم الدقي، محافظة الجيزة 3750302",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/hesham-farwk-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-55464c2e27b69c",
+    "kind": "dentist",
+    "name": "دكتور خالد عبد الحميد حرحش",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "7 abi emama st.، الدقي، قسم الجيزة، محافظة الجيزة 3750352",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/khaled-abdelhamid-hrhsh-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-50c431a3737153",
+    "kind": "dentist",
+    "name": "دكتور خالد الجعلى",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "50 ش محيي الدين أبو العز، الدقي، قسم الدقي، محافظة الجيزة 3751063",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/khaled-el-galy-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-0880d319804b41",
+    "kind": "dentist",
+    "name": "دكتور خالد موسى",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "32 ش المساحة، الدقي، قسم الجيزة، محافظة الجيزة 3750352",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/khaled-mwsy-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-e6e22111bf3d2b",
+    "kind": "dentist",
+    "name": "دكتور خيرى المرسى",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "126 محيي الدين أبو العز، الدقي، قسم الدقي، محافظة الجيزة 12611",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/khyry-el-morsy-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-a2d39fa0c9493b",
+    "kind": "dentist",
+    "name": "دكتور كيرلس ميلاد وليم",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "3 أ، 3 حسين كمال، الدقي، قسم الدقي، محافظة الجيزة 12211",
+    "hours": {
+      "الاثنين": "14:00-22:00",
+      "الثلاثاء": "14:00-22:00",
+      "الأربعاء": "14:00-22:00",
+      "الخميس": "14:00-22:00",
+      "الجمعة": "14:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/kyrls-milad-wlym-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-89893820538c26",
+    "kind": "dentist",
+    "name": "دكتور محمود نور",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "79 شارع مصدق، الدقي، قسم الدقي، محافظة الجيزة 12611",
+    "hours": {
+      "السبت": "14:00-23:00",
+      "الأحد": "14:00-23:00",
+      "الاثنين": "14:00-23:00",
+      "الثلاثاء": "14:00-23:00",
+      "الأربعاء": "14:00-23:00",
+      "الخميس": "14:00-23:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mahmoud-nour-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-78536fd3be9f17",
+    "kind": "dentist",
+    "name": "دكتور محمد عباس الغرباوى",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "143 التحرير، الدقي أ، قسم الدقي، محافظة الجيزة 3750332",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/mohamed-abas-el-ghrbawy-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-7cc78b5ca11441",
+    "kind": "dentist",
+    "name": "دكتور محمد أحمد بدوى",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "شارع ابي اميمه،، الدقي أ، قسم الدقي، محافظة الجيزة 3750333",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/mohamed-ahmed-bdwy-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-2d57e37f79d183",
+    "kind": "dentist",
+    "name": "دكتور محمد أنور السعيد",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "24 جده، الدقي، قسم الدقي، محافظة الجيزة 3751080",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/mohamed-anwr-el-said-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-79617e4b2de617",
+    "kind": "dentist",
+    "name": "دكتور محمد بهجت",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "26R6+CG4، الدقي أ، قسم الدقي، محافظة الجيزة 3753011",
+    "hours": {
+      "السبت": "18:00-21:00",
+      "الأحد": "18:00-21:00",
+      "الاثنين": "18:00-21:00",
+      "الثلاثاء": "18:00-21:00",
+      "الأربعاء": "18:00-21:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mohamed-bhgt-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-d08afa8ccaad70",
+    "kind": "dentist",
+    "name": "دكتور محمد محروس شعراوى",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "26Q4+W9M، شارع مصدق، الدقي، قسم الدقي، محافظة الجيزة 3751220",
+    "hours": {
+      "السبت": "11:00-23:00",
+      "الأحد": "11:00-23:00",
+      "الاثنين": "11:00-23:00",
+      "الثلاثاء": "11:00-23:00",
+      "الأربعاء": "11:00-23:00",
+      "الخميس": "11:00-23:00",
+      "الجمعة": "11:00-23:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mohamed-mhrws-sharawy-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-42e5fc7a3dd7ad",
+    "kind": "dentist",
+    "name": "Dr. Morad Naguib",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "4a جهينه، الدقي أ، قسم الدقي، محافظة الجيزة 3750330",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/morad-naguib-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-9689050919e08e",
+    "kind": "dentist",
+    "name": "دكتور مصطفى محمود",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "٤٦ سليمان جوهر، الدقي أ، قسم الدقي، محافظة الجيزة 3753101",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/mostafa-mahmoud-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-c1509107ef1178",
+    "kind": "dentist",
+    "name": "دكتور مراد لمعى",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "26Q5+W46، شارع مصدق، الدقي، قسم الدقي، محافظة الجيزة 3751132",
+    "hours": {
+      "السبت": "17:00-22:00",
+      "الأحد": "17:00-22:00",
+      "الاثنين": "17:00-22:00",
+      "الثلاثاء": "17:00-22:00",
+      "الأربعاء": "17:00-22:00",
+      "الخميس": "17:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mrad-lmay-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-8b0363a7a6cca8",
+    "kind": "dentist",
+    "name": "دكتورة مريم حاتم عبداللطيف",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "٩٢ التحرير، الدقي، قسم الدقي، محافظة الجيزة 3751120",
+    "hours": {
+      "السبت": "11:00-22:00",
+      "الأحد": "11:00-22:00",
+      "الاثنين": "11:00-22:00",
+      "الثلاثاء": "11:00-22:00",
+      "الأربعاء": "11:00-22:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/mrym-hatem-abdellatif-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-d431c614784a8d",
+    "kind": "dentist",
+    "name": "دكتور صلاح على بدر",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "4 محيي الدين أبو العز، الدقي، قسم الدقي، محافظة الجيزة 3750161",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/salah-ali-bdr-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-a8362db55c03b4",
+    "kind": "dentist",
+    "name": "Dr. Shady Ali Hussein",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "20 شارع نادي الصيد، الدقي، قسم الدقي، محافظة الجيزة 12627",
+    "hours": {
+      "السبت": "13:00-23:00",
+      "الأحد": "13:00-23:00",
+      "الاثنين": "13:00-23:00",
+      "الثلاثاء": "13:00-23:00",
+      "الأربعاء": "13:00-23:00",
+      "الخميس": "13:00-23:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/shady-ali-hussein-sheikh-zayed",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-a2646161f8f7ab",
+    "kind": "dentist",
+    "name": "Dr. Sherif Ezzat",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "فوق بنك الوفا التجاري, 30 محي الدين أبو العز، الدقي، قسم الدقي، محافظة الجيزة 12311",
+    "hours": {
+      "السبت": "13:00-15:00",
+      "الأحد": "17:30-21:00",
+      "الثلاثاء": "17:30-21:00",
+      "الأربعاء": "13:00-15:00",
+      "الخميس": "17:30-21:00"
+    },
+    "source_url": "https://dakatramisr.com/dr/sherif-ezzat-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dok-01f3b624afdf4c",
+    "kind": "dentist",
+    "name": "Dr. Tarek Harhash",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "7 أبي إمامه، الدقي أ، قسم الدقي، محافظة الجيزة 3750352",
+    "hours": {},
+    "source_url": "https://dakatramisr.com/dr/tarek-harhash-dokki",
+    "source_name": "دكاترة مصر",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dokki-zain",
+    "name": "زين كلينك للأسنان",
+    "kind": "centre",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "٤٢ شارع مصدق، الدقي، الجيزة",
+    "numbers": [
+      "01061647474"
+    ],
+    "source_url": "https://zaindentalclinic.com/ar/contact-us-ar/",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dokki-smart",
+    "name": "سمارت دنتال كلينك",
+    "kind": "centre",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "٩٢ شارع التحرير، برج ساريدار، الدقي، الجيزة",
+    "numbers": [
+      "0237612636"
+    ],
+    "source_url": "https://smartdental-clinic.com/",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dokki-la-vie",
+    "name": "لا ڤي للأسنان، فرع الدقي",
+    "kind": "centre",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "٤٠ شارع ميخائيل بخوم، الدقي، الجيزة",
+    "numbers": [
+      "01114959653",
+      "01114959365"
+    ],
+    "source_url": "https://laviedentalcenter.com/ar/%d9%81%d8%b1%d8%b9-%d8%a7%d9%84%d8%af%d9%82%d9%8a/",
+    "retrieved_at": "2026-12-15"
+  },
+  {
+    "slug": "giz-dokki-aleyada",
+    "name": "العيادة لطب الأسنان",
+    "kind": "centre",
+    "governorate": "الجيزة",
+    "area": "الدقي",
+    "address": "٦٠ شارع السودان، الدقي، الجيزة",
+    "source_url": "https://aleyadadental.com/",
+    "retrieved_at": "2026-12-15"
+  }
+]
