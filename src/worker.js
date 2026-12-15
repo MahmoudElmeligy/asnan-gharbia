@@ -22,15 +22,38 @@ const todayCairo = () => {
   return { day: DAY_EN[wd] || '', hm: `${get('hour')}:${get('minute')}` };
 };
 const toMin = (hm) => { const [h, m] = String(hm).split(':').map(Number); return h * 60 + (m || 0); };
+// ٤ م / ١٢ ص — تنسيق وقت مقروء
+function arTime(hm) {
+  const [h0, m] = String(hm).split(':').map(Number);
+  const suffix = h0 >= 12 ? 'م' : 'ص';
+  const h = h0 % 12 === 0 ? 12 : h0 % 12;
+  return m ? `${h}:${String(m).padStart(2, '0')} ${suffix}` : `${h} ${suffix}`;
+}
+
+// حالة اليوم: مفتوح دلوقتي، أو أقرب ميعاد فتح جاي. من غير مواعيد = null (مافيش شارة خالص).
 function openState(hours) {
   if (!hours) return null;
   const t = todayCairo();
-  const span = hours[t.day];
-  if (!span) return { open: false, day: t.day, today: null };
-  const [a, b] = span.split('-');
-  const now = toMin(t.hm), o = toMin(a), c = toMin(b);
-  const open = c > o ? now >= o && now < c : now >= o || now < c;
-  return { open, day: t.day, today: span };
+  const todayIdx = DAYS.indexOf(t.day);
+  if (todayIdx < 0) return null;
+  const now = toMin(t.hm);
+  const todaySpan = hours[t.day];
+  if (todaySpan) {
+    const [a, b] = todaySpan.split('-');
+    const o = toMin(a), c = toMin(b);
+    const isOpen = c > o ? now >= o && now < c : now >= o;
+    if (isOpen) return { open: true, label: 'مفتوح الآن', day: t.day, today: todaySpan };
+    if (now < o) return { open: false, label: `يفتح ${arTime(a)}`, day: t.day, today: todaySpan };
+  }
+  for (let i = 1; i <= 7; i++) {
+    const d = DAYS[(todayIdx + i) % 7];
+    const span = hours[d];
+    if (!span) continue;
+    const at = span.split('-')[0];
+    const when = i === 1 ? 'غدًا' : d;
+    return { open: false, label: `يفتح ${when} ${arTime(at)}`, day: t.day, today: todaySpan || null };
+  }
+  return null;
 }
 const telHref = (p) => 'tel:' + String(p).replace(/\s/g, '');
 const waNumber = (p) => {
@@ -95,6 +118,15 @@ ${noindex ? '<meta name="robots" content="noindex">' : ''}
       <a href="/claim" class="nav-cta">أضف عيادتك</a>
     </nav>
   </div>
+  <div class="mobile-nav">
+    <div class="wrap">
+      <a href="/search?kind=dentist">الأطباء</a>
+      <a href="/search?kind=centre">المراكز</a>
+      <a href="/search">بحث</a>
+      <a href="/about">عن الدليل</a>
+      <a href="/claim">أضف عيادتك</a>
+    </div>
+  </div>
 </header>
 ${body}
 <footer class="site-footer">
@@ -134,8 +166,7 @@ function card(r) {
   const st = openState(hours);
   const chips = [];
   chips.push(`<span class="chip ${r.kind === 'centre' ? 'chip-accent' : ''}">${esc(KIND_AR[r.kind] || 'طبيب أسنان')}</span>`);
-  if (st) chips.push(`<span class="chip ${st.open ? 'chip-open' : 'chip-closed'}">${st.open ? 'مفتوح الآن' : 'مغلق الآن'}</span>`);
-  else if (!Object.keys(hours).length) chips.push(`<span class="chip chip-soft">المواعيد غير متاحة</span>`);
+  if (st) chips.push(`<span class="chip ${st.open ? 'chip-open' : 'chip-next'}">${st.label}</span>`);
   return `<article class="doc-card">
     <div class="card-top">
       <h3><a href="/p/${encodeURIComponent(r.slug)}">${esc(r.name)}</a></h3>
@@ -143,7 +174,7 @@ function card(r) {
     <div>${chips.join(' ')}</div>
     <div class="card-meta">
       <div class="row">${IC.pin}<span>${esc(r.area || 'الغربية')}${r.address ? ' — ' + esc(r.address) : ''}</span></div>
-      ${st && st.today ? `<div class="row">${IC.clock}<span>${esc(st.day)}: <span class="num">${esc(st.today)}</span></span></div>` : ''}
+      ${st && st.today ? `<div class="row">${IC.clock}<span>${esc(st.day)}: <span class="num">${esc(st.today.replace('-', ' — '))}</span></span></div>` : ''}
       ${phones.length ? `<div class="row">${IC.phone}<span class="num">${esc(phones[0].number)}</span></div>` : `<div class="row">${IC.phone}<span class="muted">الرقم غير منشور</span></div>`}
     </div>
     <div class="card-foot">
@@ -299,6 +330,7 @@ async function search(env, url) {
 
   let list = rows;
   if (openOnly) list = rows.filter((r) => { const s = openState(parseHours(r.hours)); return s && s.open; });
+  const topAreas = areas.slice(0, 3);
 
   const total = list.length;
   const pages = Math.max(1, Math.ceil(total / PAGE_SIZE));
@@ -340,7 +372,14 @@ async function search(env, url) {
           <h1>${esc(heading)}${area ? ' في ' + esc(area) : ''}</h1>
           <span class="count">${num(total)} نتيجة</span>
         </div>
-        ${slice.length ? `<div class="card-grid" style="grid-template-columns:repeat(2,1fr)">${slice.map(card).join('')}</div>` : `<div class="empty"><p>مفيش نتايج مطابقة. جرّب مدينة تانية أو كلمة أقصر.</p></div>`}
+        ${slice.length ? `<div class="card-grid" style="grid-template-columns:repeat(2,1fr)">${slice.map(card).join('')}</div>` : `<div class="empty">
+          <h3>مفيش نتايج مطابقة للفلتر ده</h3>
+          <p>أسهل خطوة: شيل فلتر واحد. أو اختار مدينة جنبك من دول، كلهم فيهم ملفات بمصادرها.</p>
+          <div class="empty-actions">
+            <a class="btn btn-primary" href="/search">كل الأطباء في الغربية</a>
+            ${topAreas.map((a) => `<a class="btn btn-outline" href="/search?area=${encodeURIComponent(a.area)}">${esc(a.area)} <span class="num">(${num(a.n)})</span></a>`).join('')}
+          </div>
+        </div>`}
         ${pages > 1 ? `<div class="pager">${page > 1 ? `<a href="${qs(page - 1)}" aria-label="السابق">›</a>` : ''}${pagerBtns.join('')}${page < pages ? `<a href="${qs(page + 1)}" aria-label="التالي">‹</a>` : ''}</div>` : ''}
       </section>
     </div>
@@ -365,7 +404,7 @@ async function profile(env, slug) {
   const contact = `
     <div class="contact-card">
       <h2>التواصل والوصول</h2>
-      <p class="hint">${st ? (st.open ? 'العيادة مفتوحة الآن حسب المواعيد المنشورة.' : 'العيادة مقفولة الآن حسب المواعيد المنشورة.') : 'المواعيد مش منشورة، فالأفضل تكلم قبل ما تروح.'}</p>
+      <p class="hint">${st ? (st.open ? 'العيادة مفتوحة الآن حسب المواعيد المنشورة.' : `العيادة مقفولة دلوقتي، ${st.label} حسب المواعيد المنشورة.`) : 'المواعيد مش منشورة في المصدر، فالأفضل تكلم قبل ما تروح.'}</p>
       ${phones.length
         ? phones.slice(0, 3).map((p) => `<a class="btn btn-primary" href="${esc(telHref(p.number))}">${IC.phone}<span class="num">${esc(p.number)}</span></a>`).join('')
         : `<div class="no-phone">الرقم مش منشور علنًا في المصادر اللي جمعناها. تقدر توصله من صفحته على المصدر، أو لو انت صاحب العيادة ضيف رقمك من زرار «طالب بالملف».</div>`}
@@ -394,7 +433,7 @@ async function profile(env, slug) {
             <h1>${esc(r.name)}</h1>
             <div class="badges">
               <span class="chip ${r.kind === 'centre' ? 'chip-accent' : ''}">${esc(KIND_AR[r.kind] || 'طبيب أسنان')}</span>
-              ${st ? `<span class="chip ${st.open ? 'chip-open' : 'chip-closed'}">${st.open ? 'مفتوح الآن' : 'مغلق الآن'}</span>` : ''}
+              ${st ? `<span class="chip ${st.open ? 'chip-open' : 'chip-next'}">${st.label}</span>` : `<span class="chip chip-soft">المواعيد غير منشورة</span>`}
               ${r.claimed ? `<span class="chip chip-soft">بيانات مؤكدة من صاحب العيادة</span>` : `<span class="chip chip-soft">بيانات من مصدر عام</span>`}
             </div>
           </div>
@@ -553,6 +592,7 @@ export default {
         return new Response(JSON.stringify(s), { headers: { 'content-type': 'application/json; charset=utf-8' } });
       }
     } catch (e) {
+      console.error('ERR', e && e.stack ? e.stack : String(e));
       return html(layout({ title: 'خطأ', body: `<main class="wrap prose"><h1>حصلت مشكلة</h1><p>جرّب تحديث الصفحة بعد شوية.</p></main>` }), 500);
     }
 
